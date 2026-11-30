@@ -43,12 +43,14 @@
     "https://www.sigmacomputing.com/blog/agentic-workflows-data-analysis",
     "https://www.sigmacomputing.com/blog/agile-analytics-provides-answers-for-daily-decision-making",
     "https://www.sigmacomputing.com/blog/agile-bi-reporting-workflows",
+    "https://www.sigmacomputing.com/blog/ai-adoption-in-business-intelligence",
     "https://www.sigmacomputing.com/blog/ai-agent-write-access",
     "https://www.sigmacomputing.com/blog/ai-agents-automated-reporting",
     "https://www.sigmacomputing.com/blog/ai-agents-customer-support-success",
     "https://www.sigmacomputing.com/blog/ai-agents-demand-forecasting",
     "https://www.sigmacomputing.com/blog/ai-agents-eliminate-hours-of-repetitive-data-work",
     "https://www.sigmacomputing.com/blog/ai-agents-finance-fpa",
+    "https://www.sigmacomputing.com/blog/ai-agents-for-financial-services",
     "https://www.sigmacomputing.com/blog/ai-agents-for-hr-people-operations",
     "https://www.sigmacomputing.com/blog/ai-agents-for-manufacturing-operations",
     "https://www.sigmacomputing.com/blog/ai-agents-for-people-analytics-software",
@@ -1133,6 +1135,24 @@
     "https://www.sigmacomputing.com/resources/webinars-and-events/zero-to-60-building-embedded-analytics-applications-powered-by-snowflake-and-sigma-video"
   ],
   "items": {
+    "https://www.sigmacomputing.com/blog/ai-agents-for-financial-services": {
+      "url": "https://www.sigmacomputing.com/blog/ai-agents-for-financial-services",
+      "title": "AI agents for financial services: Use cases and controls",
+      "description": "Learn which jobs AI agents do in financial services, how much autonomy each should get, and the audit logs and access controls regulators expect.",
+      "image": "https://cdn.sanity.io/images/9i48iita/production/a736cd8df8d58c54a128f8676a0b228d823f0b2a-2400x1300.png?rect=0,23,2400,1254&w=1200&h=627&fit=crop&auto=format",
+      "category": "Fundamentals",
+      "first_seen": "2026-11-30T07:41:15.049992+00:00",
+      "pub_date": "2026-11-29T00:00:00+00:00"
+    },
+    "https://www.sigmacomputing.com/blog/ai-adoption-in-business-intelligence": {
+      "url": "https://www.sigmacomputing.com/blog/ai-adoption-in-business-intelligence",
+      "title": "AI adoption in business intelligence: A governed rollout",
+      "description": "Plan AI adoption in business intelligence that IT can govern, with warehouse security, role-based AI controls, and usage tracking from day one.",
+      "image": "https://cdn.sanity.io/images/9i48iita/production/e1ad02ce63758ebda1f877ba33478af7f3465532-2400x1300.png?rect=0,23,2400,1254&w=1200&h=627&fit=crop&auto=format",
+      "category": "Fundamentals",
+      "first_seen": "2026-11-30T07:41:16.277101+00:00",
+      "pub_date": "2026-11-29T00:00:00+00:00"
+    },
     "https://www.sigmacomputing.com/blog/build-full-stack-apps-sigma-ai": {
       "url": "https://www.sigmacomputing.com/blog/build-full-stack-apps-sigma-ai",
       "title": "How to build full stack apps in Sigma with AI",
@@ -1563,24 +1583,6 @@
       "image": "https://cdn.sanity.io/images/9i48iita/production/5167f1ead0aa4e837e9c75d0a1fee4ce9589c6a0-2400x1300.png?rect=0,23,2400,1254&w=1200&h=627&fit=crop&auto=format",
       "category": "Fundamentals",
       "first_seen": "2026-10-14T21:30:35.755719+00:00",
-      "pub_date": "2026-10-14T00:00:00+00:00"
-    },
-    "https://www.sigmacomputing.com/blog/build-data-app": {
-      "url": "https://www.sigmacomputing.com/blog/build-data-app",
-      "title": "How to build a data app: Step-by-step guide",
-      "description": "Learn how to build a data app on Sigma in clear steps: connect your warehouse, add Input Tables, wire actions, and replace spreadsheet workflows without custom development.",
-      "image": "https://cdn.sanity.io/images/9i48iita/production/f1024ca1a607dcb25b01be08619341568bcc35bd-2400x1300.png?rect=0,23,2400,1254&w=1200&h=627&fit=crop&auto=format",
-      "category": "Fundamentals",
-      "first_seen": "2026-10-14T21:30:37.153036+00:00",
-      "pub_date": "2026-10-14T00:00:00+00:00"
-    },
-    "https://www.sigmacomputing.com/blog/kpi-tracking": {
-      "url": "https://www.sigmacomputing.com/blog/kpi-tracking",
-      "title": "KPI tracking: How to monitor and report on key metrics",
-      "description": "Learn what KPI tracking is, why it lags behind the business, and how to monitor and report on key metrics without manual exports or stale data.",
-      "image": "https://cdn.sanity.io/images/9i48iita/production/812361199012a0c1d4f3a9b6dcfd8b2bb1b37880-2400x1300.png?rect=0,23,2400,1254&w=1200&h=627&fit=crop&auto=format",
-      "category": "Fundamentals",
-      "first_seen": "2026-10-14T21:30:38.555451+00:00",
       "pub_date": "2026-10-14T00:00:00+00:00"
     }
   }
