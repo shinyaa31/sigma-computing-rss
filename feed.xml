@@ -5,8 +5,17 @@
     <link>https://www.sigmacomputing.com/blog</link>
     <description>sitemap.xmlから生成した非公式RSSフィードです。</description>
     <language>en</language>
-    <lastBuildDate>Mon, 30 Nov 2026 07:41:16 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 22:17:06 +0000</lastBuildDate>
     <atom:link href="https://shinyaa31.github.io/sigma-computing-rss/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>How EPIC Creative Builds Personalized Client Experiences in Sigma</title>
+      <link>https://www.sigmacomputing.com/resources/webinars-and-events/how-epic-creative-builds-personalized-client-experiences-in-sigma</link>
+      <guid isPermaLink="true">https://www.sigmacomputing.com/resources/webinars-and-events/how-epic-creative-builds-personalized-client-experiences-in-sigma</guid>
+      <pubDate>Mon, 30 Nov 2026 19:50:06 +0000</pubDate>
+      <description>See how EPIC Creative uses Sigma to build personalized client experiences and turn data into insights tailored to client needs.</description>
+      <category>Webinars &amp; Events</category>
+      <enclosure url="https://cdn.sanity.io/images/9i48iita/production/aed937c2f5e7620dbb4849a69795b7f1d35f57d6-1200x628.png?rect=0,1,1200,627&amp;w=1200&amp;h=627&amp;fit=crop&amp;auto=format" type="image/png" length="0"/>
+    </item>
     <item>
       <title>AI agents for financial services: Use cases and controls</title>
       <link>https://www.sigmacomputing.com/blog/ai-agents-for-financial-services</link>
@@ -444,15 +453,6 @@
       <description>Data science and data analysis aren't the same. Learn which discipline your business request actually needs, and how self-service analytics can help clear the queue.</description>
       <category>Fundamentals</category>
       <enclosure url="https://cdn.sanity.io/images/9i48iita/production/be25b2424b05c11ead84d0c401656163292f2429-2400x1300.png?rect=0,23,2400,1254&amp;w=1200&amp;h=627&amp;fit=crop&amp;auto=format" type="image/png" length="0"/>
-    </item>
-    <item>
-      <title>Vertical AI agents: Why analytics agents need domain context</title>
-      <link>https://www.sigmacomputing.com/blog/vertical-ai-agents</link>
-      <guid isPermaLink="true">https://www.sigmacomputing.com/blog/vertical-ai-agents</guid>
-      <pubDate>Wed, 14 Oct 2026 00:00:00 +0000</pubDate>
-      <description>General AI agents fail at enterprise BI. Learn why vertical AI agents with governed metric definitions and warehouse context deliver accurate analytics answers.</description>
-      <category>Fundamentals</category>
-      <enclosure url="https://cdn.sanity.io/images/9i48iita/production/5167f1ead0aa4e837e9c75d0a1fee4ce9589c6a0-2400x1300.png?rect=0,23,2400,1254&amp;w=1200&amp;h=627&amp;fit=crop&amp;auto=format" type="image/png" length="0"/>
     </item>
   </channel>
 </rss>

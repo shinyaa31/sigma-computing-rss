@@ -1018,6 +1018,7 @@
     "https://www.sigmacomputing.com/resources/webinars-and-events/high-growth-a-i-leaders-spill-their-secrets-to-success",
     "https://www.sigmacomputing.com/resources/webinars-and-events/how-blackstone-accelerates-decisions-with-a-common-analytics-language",
     "https://www.sigmacomputing.com/resources/webinars-and-events/how-claude-and-the-sigma-mcp-plugin-changed-my-life",
+    "https://www.sigmacomputing.com/resources/webinars-and-events/how-epic-creative-builds-personalized-client-experiences-in-sigma",
     "https://www.sigmacomputing.com/resources/webinars-and-events/how-finance-can-move-beyond-spreadsheets",
     "https://www.sigmacomputing.com/resources/webinars-and-events/how-i-made-poker-in-sigma",
     "https://www.sigmacomputing.com/resources/webinars-and-events/how-ipipeline-leverages-sigma-to-enable-data-sharing-and-self-service-analytics",
@@ -1135,6 +1136,15 @@
     "https://www.sigmacomputing.com/resources/webinars-and-events/zero-to-60-building-embedded-analytics-applications-powered-by-snowflake-and-sigma-video"
   ],
   "items": {
+    "https://www.sigmacomputing.com/resources/webinars-and-events/how-epic-creative-builds-personalized-client-experiences-in-sigma": {
+      "url": "https://www.sigmacomputing.com/resources/webinars-and-events/how-epic-creative-builds-personalized-client-experiences-in-sigma",
+      "title": "How EPIC Creative Builds Personalized Client Experiences in Sigma",
+      "description": "See how EPIC Creative uses Sigma to build personalized client experiences and turn data into insights tailored to client needs.",
+      "image": "https://cdn.sanity.io/images/9i48iita/production/aed937c2f5e7620dbb4849a69795b7f1d35f57d6-1200x628.png?rect=0,1,1200,627&w=1200&h=627&fit=crop&auto=format",
+      "category": "Webinars & Events",
+      "first_seen": "2026-11-30T22:17:06.824461+00:00",
+      "pub_date": "2026-11-30T19:50:06+00:00"
+    },
     "https://www.sigmacomputing.com/blog/ai-agents-for-financial-services": {
       "url": "https://www.sigmacomputing.com/blog/ai-agents-for-financial-services",
       "title": "AI agents for financial services: Use cases and controls",
@@ -1574,15 +1584,6 @@
       "image": "https://cdn.sanity.io/images/9i48iita/production/be25b2424b05c11ead84d0c401656163292f2429-2400x1300.png?rect=0,23,2400,1254&w=1200&h=627&fit=crop&auto=format",
       "category": "Fundamentals",
       "first_seen": "2026-10-14T21:30:34.236971+00:00",
-      "pub_date": "2026-10-14T00:00:00+00:00"
-    },
-    "https://www.sigmacomputing.com/blog/vertical-ai-agents": {
-      "url": "https://www.sigmacomputing.com/blog/vertical-ai-agents",
-      "title": "Vertical AI agents: Why analytics agents need domain context",
-      "description": "General AI agents fail at enterprise BI. Learn why vertical AI agents with governed metric definitions and warehouse context deliver accurate analytics answers.",
-      "image": "https://cdn.sanity.io/images/9i48iita/production/5167f1ead0aa4e837e9c75d0a1fee4ce9589c6a0-2400x1300.png?rect=0,23,2400,1254&w=1200&h=627&fit=crop&auto=format",
-      "category": "Fundamentals",
-      "first_seen": "2026-10-14T21:30:35.755719+00:00",
       "pub_date": "2026-10-14T00:00:00+00:00"
     }
   }
