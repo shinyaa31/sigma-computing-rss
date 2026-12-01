@@ -5,8 +5,26 @@
     <link>https://www.sigmacomputing.com/blog</link>
     <description>sitemap.xmlから生成した非公式RSSフィードです。</description>
     <language>en</language>
-    <lastBuildDate>Mon, 30 Nov 2026 22:17:06 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 15:34:32 +0000</lastBuildDate>
     <atom:link href="https://shinyaa31.github.io/sigma-computing-rss/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Level-Up, LIVE! | Intro to Sigma</title>
+      <link>https://www.sigmacomputing.com/resources/webinars-and-events/level-up-live-or-intro-to-sigma</link>
+      <guid isPermaLink="true">https://www.sigmacomputing.com/resources/webinars-and-events/level-up-live-or-intro-to-sigma</guid>
+      <pubDate>Tue, 01 Dec 2026 14:52:29 +0000</pubDate>
+      <description>Level up your Sigma skills. Watch, learn, or build along as you explore fundamentals in this interactive livestream.</description>
+      <category>Webinars &amp; Events</category>
+      <enclosure url="https://cdn.sanity.io/images/9i48iita/production/fae3b40b7579a91ac85ecd81774e3184c00f4d9b-1200x628.png?rect=0,1,1200,627&amp;w=1200&amp;h=627&amp;fit=crop&amp;auto=format" type="image/png" length="0"/>
+    </item>
+    <item>
+      <title>Introducing editable pivot tables: plan right in the grid</title>
+      <link>https://www.sigmacomputing.com/blog/editable-pivot-tables</link>
+      <guid isPermaLink="true">https://www.sigmacomputing.com/blog/editable-pivot-tables</guid>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+      <description>See how editable pivot tables let teams type plans into totals and subtotals, with every edit written back to your data warehouse. Now in public beta.</description>
+      <category>Product Updates</category>
+      <enclosure url="https://cdn.sanity.io/images/9i48iita/production/e7be022c81f42143d3b959f770ec4af4d591a34f-2400x1260.png?rect=0,3,2400,1254&amp;w=1200&amp;h=627&amp;fit=crop&amp;auto=format" type="image/png" length="0"/>
+    </item>
     <item>
       <title>How EPIC Creative Builds Personalized Client Experiences in Sigma</title>
       <link>https://www.sigmacomputing.com/resources/webinars-and-events/how-epic-creative-builds-personalized-client-experiences-in-sigma</link>
@@ -15,6 +33,24 @@
       <description>See how EPIC Creative uses Sigma to build personalized client experiences and turn data into insights tailored to client needs.</description>
       <category>Webinars &amp; Events</category>
       <enclosure url="https://cdn.sanity.io/images/9i48iita/production/aed937c2f5e7620dbb4849a69795b7f1d35f57d6-1200x628.png?rect=0,1,1200,627&amp;w=1200&amp;h=627&amp;fit=crop&amp;auto=format" type="image/png" length="0"/>
+    </item>
+    <item>
+      <title>AI-powered embedded analytics: How to ship it safely</title>
+      <link>https://www.sigmacomputing.com/blog/ai-powered-embedded-analytics</link>
+      <guid isPermaLink="true">https://www.sigmacomputing.com/blog/ai-powered-embedded-analytics</guid>
+      <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
+      <description>AI-powered embedded analytics puts AI on each customer's data inside your product. Learn the controls that keep tenants' data apart.</description>
+      <category>Fundamentals</category>
+      <enclosure url="https://cdn.sanity.io/images/9i48iita/production/20ee8a73090799c0aec09209d5423b50d800c11c-2400x1300.png?rect=0,23,2400,1254&amp;w=1200&amp;h=627&amp;fit=crop&amp;auto=format" type="image/png" length="0"/>
+    </item>
+    <item>
+      <title>AI agents vs agentic AI: What's the difference?</title>
+      <link>https://www.sigmacomputing.com/blog/ai-agents-vs-agentic-ai</link>
+      <guid isPermaLink="true">https://www.sigmacomputing.com/blog/ai-agents-vs-agentic-ai</guid>
+      <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
+      <description>AI agent vs agentic AI: understand the difference, where agents hit limits in analytics, and what governed agentic AI needs from your data platform.</description>
+      <category>Fundamentals</category>
+      <enclosure url="https://cdn.sanity.io/images/9i48iita/production/f85cdfcc68a354b9e598b005d2f9fc5f73129408-2400x1300.png?rect=0,23,2400,1254&amp;w=1200&amp;h=627&amp;fit=crop&amp;auto=format" type="image/png" length="0"/>
     </item>
     <item>
       <title>AI agents for financial services: Use cases and controls</title>
@@ -417,42 +453,6 @@
       <description>Build secure agentic workflows for data analysis. Explore architectures, implementation steps, and AI governance best practices.</description>
       <category>Fundamentals</category>
       <enclosure url="https://cdn.sanity.io/images/9i48iita/production/3fbd5775da0792c0fa7fb365e948a857344f293b-2400x1300.png?rect=0,23,2400,1254&amp;w=1200&amp;h=627&amp;fit=crop&amp;auto=format" type="image/png" length="0"/>
-    </item>
-    <item>
-      <title>6 Embedded analytics use cases across industries</title>
-      <link>https://www.sigmacomputing.com/blog/embedded-analytics-use-cases</link>
-      <guid isPermaLink="true">https://www.sigmacomputing.com/blog/embedded-analytics-use-cases</guid>
-      <pubDate>Wed, 14 Oct 2026 00:00:00 +0000</pubDate>
-      <description>Embedded analytics for retail, healthcare, finance, insurance, logistics, and manufacturing, with warehouse-inherited security and writeback.</description>
-      <category>Fundamentals</category>
-      <enclosure url="https://cdn.sanity.io/images/9i48iita/production/7c99de67f6928e80f153fd410b3de4cea0c3ff06-2400x1300.png?rect=0,23,2400,1254&amp;w=1200&amp;h=627&amp;fit=crop&amp;auto=format" type="image/png" length="0"/>
-    </item>
-    <item>
-      <title>5 Ecommerce analytics metrics that reveal profitability</title>
-      <link>https://www.sigmacomputing.com/blog/ecommerce-analytics</link>
-      <guid isPermaLink="true">https://www.sigmacomputing.com/blog/ecommerce-analytics</guid>
-      <pubDate>Wed, 14 Oct 2026 00:00:00 +0000</pubDate>
-      <description>Ecommerce analytics that reveal profitability: CAC, contribution margin, LTV-to-CAC ratio, cohort retention, and repeat purchase rate.</description>
-      <category>Fundamentals</category>
-      <enclosure url="https://cdn.sanity.io/images/9i48iita/production/f1016adf34b64d8f729014d55f82503a984d292c-2400x1300.png?rect=0,23,2400,1254&amp;w=1200&amp;h=627&amp;fit=crop&amp;auto=format" type="image/png" length="0"/>
-    </item>
-    <item>
-      <title>Procurement analytics: Benefits, use cases &amp; how to start</title>
-      <link>https://www.sigmacomputing.com/blog/procurement-analytics</link>
-      <guid isPermaLink="true">https://www.sigmacomputing.com/blog/procurement-analytics</guid>
-      <pubDate>Wed, 14 Oct 2026 00:00:00 +0000</pubDate>
-      <description>Learn what procurement analytics is, why enterprises need it, and how to implement spend, supplier, and contract analysis on live warehouse data.</description>
-      <category>Fundamentals</category>
-      <enclosure url="https://cdn.sanity.io/images/9i48iita/production/3036a96a35477eac481a25f60b20e38f19f54017-2400x1300.png?rect=0,23,2400,1254&amp;w=1200&amp;h=627&amp;fit=crop&amp;auto=format" type="image/png" length="0"/>
-    </item>
-    <item>
-      <title>Data science vs. data analysis: Key differences</title>
-      <link>https://www.sigmacomputing.com/blog/data-science-vs-data-analysis</link>
-      <guid isPermaLink="true">https://www.sigmacomputing.com/blog/data-science-vs-data-analysis</guid>
-      <pubDate>Wed, 14 Oct 2026 00:00:00 +0000</pubDate>
-      <description>Data science and data analysis aren't the same. Learn which discipline your business request actually needs, and how self-service analytics can help clear the queue.</description>
-      <category>Fundamentals</category>
-      <enclosure url="https://cdn.sanity.io/images/9i48iita/production/be25b2424b05c11ead84d0c401656163292f2429-2400x1300.png?rect=0,23,2400,1254&amp;w=1200&amp;h=627&amp;fit=crop&amp;auto=format" type="image/png" length="0"/>
     </item>
   </channel>
 </rss>

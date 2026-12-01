@@ -58,6 +58,7 @@
     "https://www.sigmacomputing.com/blog/ai-agents-headcount-planning-software",
     "https://www.sigmacomputing.com/blog/ai-agents-marketing-analytics",
     "https://www.sigmacomputing.com/blog/ai-agents-supply-chain-demand-planning",
+    "https://www.sigmacomputing.com/blog/ai-agents-vs-agentic-ai",
     "https://www.sigmacomputing.com/blog/ai-app-partner-portal",
     "https://www.sigmacomputing.com/blog/ai-apps-competitive-edge",
     "https://www.sigmacomputing.com/blog/ai-bi-crisis",
@@ -78,6 +79,7 @@
     "https://www.sigmacomputing.com/blog/ai-machine-learning-bi-solutions",
     "https://www.sigmacomputing.com/blog/ai-ml-bi-tools",
     "https://www.sigmacomputing.com/blog/ai-powered-analytics",
+    "https://www.sigmacomputing.com/blog/ai-powered-embedded-analytics",
     "https://www.sigmacomputing.com/blog/ai-powered-supply-chain-analytics",
     "https://www.sigmacomputing.com/blog/ai-replacing-saas",
     "https://www.sigmacomputing.com/blog/ai-spreadsheets",
@@ -329,6 +331,7 @@
     "https://www.sigmacomputing.com/blog/dynamically-assign-snowflake-roles-and-warehouses-with-sigma-user-attributes",
     "https://www.sigmacomputing.com/blog/ecommerce-analytics",
     "https://www.sigmacomputing.com/blog/edge-analytics",
+    "https://www.sigmacomputing.com/blog/editable-pivot-tables",
     "https://www.sigmacomputing.com/blog/eight-ways-to-convince-your-team",
     "https://www.sigmacomputing.com/blog/elite-premier-si-partners",
     "https://www.sigmacomputing.com/blog/elt-extract-load-transform",
@@ -1036,6 +1039,7 @@
     "https://www.sigmacomputing.com/resources/webinars-and-events/integrating-sigma-with-databricks-for-secure-self-service-insights",
     "https://www.sigmacomputing.com/resources/webinars-and-events/intro-to-sigma",
     "https://www.sigmacomputing.com/resources/webinars-and-events/leading-with-data",
+    "https://www.sigmacomputing.com/resources/webinars-and-events/level-up-live-or-intro-to-sigma",
     "https://www.sigmacomputing.com/resources/webinars-and-events/looking-to-chartio-a-new-path-video",
     "https://www.sigmacomputing.com/resources/webinars-and-events/make-analytics-part-of-your-company-dna",
     "https://www.sigmacomputing.com/resources/webinars-and-events/managing-market-volatility-with-cloud-data-analytics",
@@ -1136,6 +1140,24 @@
     "https://www.sigmacomputing.com/resources/webinars-and-events/zero-to-60-building-embedded-analytics-applications-powered-by-snowflake-and-sigma-video"
   ],
   "items": {
+    "https://www.sigmacomputing.com/resources/webinars-and-events/level-up-live-or-intro-to-sigma": {
+      "url": "https://www.sigmacomputing.com/resources/webinars-and-events/level-up-live-or-intro-to-sigma",
+      "title": "Level-Up, LIVE! | Intro to Sigma",
+      "description": "Level up your Sigma skills. Watch, learn, or build along as you explore fundamentals in this interactive livestream.",
+      "image": "https://cdn.sanity.io/images/9i48iita/production/fae3b40b7579a91ac85ecd81774e3184c00f4d9b-1200x628.png?rect=0,1,1200,627&w=1200&h=627&fit=crop&auto=format",
+      "category": "Webinars & Events",
+      "first_seen": "2026-12-01T15:34:32.633693+00:00",
+      "pub_date": "2026-12-01T14:52:29+00:00"
+    },
+    "https://www.sigmacomputing.com/blog/editable-pivot-tables": {
+      "url": "https://www.sigmacomputing.com/blog/editable-pivot-tables",
+      "title": "Introducing editable pivot tables: plan right in the grid",
+      "description": "See how editable pivot tables let teams type plans into totals and subtotals, with every edit written back to your data warehouse. Now in public beta.",
+      "image": "https://cdn.sanity.io/images/9i48iita/production/e7be022c81f42143d3b959f770ec4af4d591a34f-2400x1260.png?rect=0,3,2400,1254&w=1200&h=627&fit=crop&auto=format",
+      "category": "Product Updates",
+      "first_seen": "2026-12-01T15:34:30.087109+00:00",
+      "pub_date": "2026-12-01T00:00:00+00:00"
+    },
     "https://www.sigmacomputing.com/resources/webinars-and-events/how-epic-creative-builds-personalized-client-experiences-in-sigma": {
       "url": "https://www.sigmacomputing.com/resources/webinars-and-events/how-epic-creative-builds-personalized-client-experiences-in-sigma",
       "title": "How EPIC Creative Builds Personalized Client Experiences in Sigma",
@@ -1144,6 +1166,24 @@
       "category": "Webinars & Events",
       "first_seen": "2026-11-30T22:17:06.824461+00:00",
       "pub_date": "2026-11-30T19:50:06+00:00"
+    },
+    "https://www.sigmacomputing.com/blog/ai-powered-embedded-analytics": {
+      "url": "https://www.sigmacomputing.com/blog/ai-powered-embedded-analytics",
+      "title": "AI-powered embedded analytics: How to ship it safely",
+      "description": "AI-powered embedded analytics puts AI on each customer's data inside your product. Learn the controls that keep tenants' data apart.",
+      "image": "https://cdn.sanity.io/images/9i48iita/production/20ee8a73090799c0aec09209d5423b50d800c11c-2400x1300.png?rect=0,23,2400,1254&w=1200&h=627&fit=crop&auto=format",
+      "category": "Fundamentals",
+      "first_seen": "2026-12-01T15:34:28.791464+00:00",
+      "pub_date": "2026-11-30T00:00:00+00:00"
+    },
+    "https://www.sigmacomputing.com/blog/ai-agents-vs-agentic-ai": {
+      "url": "https://www.sigmacomputing.com/blog/ai-agents-vs-agentic-ai",
+      "title": "AI agents vs agentic AI: What's the difference?",
+      "description": "AI agent vs agentic AI: understand the difference, where agents hit limits in analytics, and what governed agentic AI needs from your data platform.",
+      "image": "https://cdn.sanity.io/images/9i48iita/production/f85cdfcc68a354b9e598b005d2f9fc5f73129408-2400x1300.png?rect=0,23,2400,1254&w=1200&h=627&fit=crop&auto=format",
+      "category": "Fundamentals",
+      "first_seen": "2026-12-01T15:34:31.381736+00:00",
+      "pub_date": "2026-11-30T00:00:00+00:00"
     },
     "https://www.sigmacomputing.com/blog/ai-agents-for-financial-services": {
       "url": "https://www.sigmacomputing.com/blog/ai-agents-for-financial-services",
@@ -1548,42 +1588,6 @@
       "image": "https://cdn.sanity.io/images/9i48iita/production/3fbd5775da0792c0fa7fb365e948a857344f293b-2400x1300.png?rect=0,23,2400,1254&w=1200&h=627&fit=crop&auto=format",
       "category": "Fundamentals",
       "first_seen": "2026-10-14T21:30:28.453921+00:00",
-      "pub_date": "2026-10-14T00:00:00+00:00"
-    },
-    "https://www.sigmacomputing.com/blog/embedded-analytics-use-cases": {
-      "url": "https://www.sigmacomputing.com/blog/embedded-analytics-use-cases",
-      "title": "6 Embedded analytics use cases across industries",
-      "description": "Embedded analytics for retail, healthcare, finance, insurance, logistics, and manufacturing, with warehouse-inherited security and writeback.",
-      "image": "https://cdn.sanity.io/images/9i48iita/production/7c99de67f6928e80f153fd410b3de4cea0c3ff06-2400x1300.png?rect=0,23,2400,1254&w=1200&h=627&fit=crop&auto=format",
-      "category": "Fundamentals",
-      "first_seen": "2026-10-14T21:30:29.826062+00:00",
-      "pub_date": "2026-10-14T00:00:00+00:00"
-    },
-    "https://www.sigmacomputing.com/blog/ecommerce-analytics": {
-      "url": "https://www.sigmacomputing.com/blog/ecommerce-analytics",
-      "title": "5 Ecommerce analytics metrics that reveal profitability",
-      "description": "Ecommerce analytics that reveal profitability: CAC, contribution margin, LTV-to-CAC ratio, cohort retention, and repeat purchase rate.",
-      "image": "https://cdn.sanity.io/images/9i48iita/production/f1016adf34b64d8f729014d55f82503a984d292c-2400x1300.png?rect=0,23,2400,1254&w=1200&h=627&fit=crop&auto=format",
-      "category": "Fundamentals",
-      "first_seen": "2026-10-14T21:30:31.387806+00:00",
-      "pub_date": "2026-10-14T00:00:00+00:00"
-    },
-    "https://www.sigmacomputing.com/blog/procurement-analytics": {
-      "url": "https://www.sigmacomputing.com/blog/procurement-analytics",
-      "title": "Procurement analytics: Benefits, use cases & how to start",
-      "description": "Learn what procurement analytics is, why enterprises need it, and how to implement spend, supplier, and contract analysis on live warehouse data.",
-      "image": "https://cdn.sanity.io/images/9i48iita/production/3036a96a35477eac481a25f60b20e38f19f54017-2400x1300.png?rect=0,23,2400,1254&w=1200&h=627&fit=crop&auto=format",
-      "category": "Fundamentals",
-      "first_seen": "2026-10-14T21:30:32.816072+00:00",
-      "pub_date": "2026-10-14T00:00:00+00:00"
-    },
-    "https://www.sigmacomputing.com/blog/data-science-vs-data-analysis": {
-      "url": "https://www.sigmacomputing.com/blog/data-science-vs-data-analysis",
-      "title": "Data science vs. data analysis: Key differences",
-      "description": "Data science and data analysis aren't the same. Learn which discipline your business request actually needs, and how self-service analytics can help clear the queue.",
-      "image": "https://cdn.sanity.io/images/9i48iita/production/be25b2424b05c11ead84d0c401656163292f2429-2400x1300.png?rect=0,23,2400,1254&w=1200&h=627&fit=crop&auto=format",
-      "category": "Fundamentals",
-      "first_seen": "2026-10-14T21:30:34.236971+00:00",
       "pub_date": "2026-10-14T00:00:00+00:00"
     }
   }
