@@ -1116,6 +1116,7 @@
     "https://www.sigmacomputing.com/resources/webinars-and-events/teachable-reimagined-its-analytics-workflow-with-sigma",
     "https://www.sigmacomputing.com/resources/webinars-and-events/the-future-of-building",
     "https://www.sigmacomputing.com/resources/webinars-and-events/the-modern-data-stack-roadblocks-and-new-possibilities",
+    "https://www.sigmacomputing.com/resources/webinars-and-events/the-sigmas",
     "https://www.sigmacomputing.com/resources/webinars-and-events/the-well-on-demand-webinar",
     "https://www.sigmacomputing.com/resources/webinars-and-events/turn-complex-scheduling-into-a-sigma-app-with-self-service-optimization",
     "https://www.sigmacomputing.com/resources/webinars-and-events/unleashing-the-power-of-modern-analytics-why-sigma-outperforms-thoughtspot",
@@ -1156,6 +1157,15 @@
       "image": "https://cdn.sanity.io/images/9i48iita/production/e7be022c81f42143d3b959f770ec4af4d591a34f-2400x1260.png?rect=0,3,2400,1254&w=1200&h=627&fit=crop&auto=format",
       "category": "Product Updates",
       "first_seen": "2026-12-01T15:34:30.087109+00:00",
+      "pub_date": "2026-12-01T00:00:00+00:00"
+    },
+    "https://www.sigmacomputing.com/resources/webinars-and-events/the-sigmas": {
+      "url": "https://www.sigmacomputing.com/resources/webinars-and-events/the-sigmas",
+      "title": "The Sigmas: Crowning the best Sigma feature of 2026",
+      "description": "Roll out the red carpet. Join The Sigmas live on December 16, vote for Sigma's best feature of 2026, and watch the finalists compete for the crown.",
+      "image": "https://cdn.sanity.io/images/9i48iita/production/0e848788f8b7f368ae9d99a52aa5b03dc4c13beb-1200x628.png?rect=0,1,1200,627&w=1200&h=627&fit=crop&auto=format",
+      "category": "Webinars & Events",
+      "first_seen": "2026-12-04T09:33:57.698410+00:00",
       "pub_date": "2026-12-01T00:00:00+00:00"
     },
     "https://www.sigmacomputing.com/resources/webinars-and-events/how-epic-creative-builds-personalized-client-experiences-in-sigma": {
@@ -1579,15 +1589,6 @@
       "image": "https://cdn.sanity.io/images/9i48iita/production/19ddf2bbd446ff8d8c5b30fe892be4505338c12a-2400x1300.png?rect=0,23,2400,1254&w=1200&h=627&fit=crop&auto=format",
       "category": "Fundamentals",
       "first_seen": "2026-10-14T21:30:26.784385+00:00",
-      "pub_date": "2026-10-14T00:00:00+00:00"
-    },
-    "https://www.sigmacomputing.com/blog/agentic-workflows-data-analysis": {
-      "url": "https://www.sigmacomputing.com/blog/agentic-workflows-data-analysis",
-      "title": "Agentic workflows in data analysis: Architecture guide",
-      "description": "Build secure agentic workflows for data analysis. Explore architectures, implementation steps, and AI governance best practices.",
-      "image": "https://cdn.sanity.io/images/9i48iita/production/3fbd5775da0792c0fa7fb365e948a857344f293b-2400x1300.png?rect=0,23,2400,1254&w=1200&h=627&fit=crop&auto=format",
-      "category": "Fundamentals",
-      "first_seen": "2026-10-14T21:30:28.453921+00:00",
       "pub_date": "2026-10-14T00:00:00+00:00"
     }
   }

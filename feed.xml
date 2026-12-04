@@ -5,7 +5,7 @@
     <link>https://www.sigmacomputing.com/blog</link>
     <description>sitemap.xmlから生成した非公式RSSフィードです。</description>
     <language>en</language>
-    <lastBuildDate>Thu, 03 Dec 2026 17:12:57 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 09:33:57 +0000</lastBuildDate>
     <atom:link href="https://shinyaa31.github.io/sigma-computing-rss/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
       <title>Level-Up, LIVE! | Intro to Sigma</title>
@@ -24,6 +24,15 @@
       <description>See how editable pivot tables let teams type plans into totals and subtotals, with every edit written back to your data warehouse. Now in public beta.</description>
       <category>Product Updates</category>
       <enclosure url="https://cdn.sanity.io/images/9i48iita/production/e7be022c81f42143d3b959f770ec4af4d591a34f-2400x1260.png?rect=0,3,2400,1254&amp;w=1200&amp;h=627&amp;fit=crop&amp;auto=format" type="image/png" length="0"/>
+    </item>
+    <item>
+      <title>The Sigmas: Crowning the best Sigma feature of 2026</title>
+      <link>https://www.sigmacomputing.com/resources/webinars-and-events/the-sigmas</link>
+      <guid isPermaLink="true">https://www.sigmacomputing.com/resources/webinars-and-events/the-sigmas</guid>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Roll out the red carpet. Join The Sigmas live on December 16, vote for Sigma's best feature of 2026, and watch the finalists compete for the crown.</description>
+      <category>Webinars &amp; Events</category>
+      <enclosure url="https://cdn.sanity.io/images/9i48iita/production/0e848788f8b7f368ae9d99a52aa5b03dc4c13beb-1200x628.png?rect=0,1,1200,627&amp;w=1200&amp;h=627&amp;fit=crop&amp;auto=format" type="image/png" length="0"/>
     </item>
     <item>
       <title>How EPIC Creative Builds Personalized Client Experiences in Sigma</title>
@@ -444,15 +453,6 @@
       <description>Manufacturing analytics turns scattered production data into decisions. Learn benefits, use cases, and how AI agents extend it.</description>
       <category>Fundamentals</category>
       <enclosure url="https://cdn.sanity.io/images/9i48iita/production/19ddf2bbd446ff8d8c5b30fe892be4505338c12a-2400x1300.png?rect=0,23,2400,1254&amp;w=1200&amp;h=627&amp;fit=crop&amp;auto=format" type="image/png" length="0"/>
-    </item>
-    <item>
-      <title>Agentic workflows in data analysis: Architecture guide</title>
-      <link>https://www.sigmacomputing.com/blog/agentic-workflows-data-analysis</link>
-      <guid isPermaLink="true">https://www.sigmacomputing.com/blog/agentic-workflows-data-analysis</guid>
-      <pubDate>Wed, 14 Oct 2026 00:00:00 +0000</pubDate>
-      <description>Build secure agentic workflows for data analysis. Explore architectures, implementation steps, and AI governance best practices.</description>
-      <category>Fundamentals</category>
-      <enclosure url="https://cdn.sanity.io/images/9i48iita/production/3fbd5775da0792c0fa7fb365e948a857344f293b-2400x1300.png?rect=0,23,2400,1254&amp;w=1200&amp;h=627&amp;fit=crop&amp;auto=format" type="image/png" length="0"/>
     </item>
   </channel>
 </rss>
