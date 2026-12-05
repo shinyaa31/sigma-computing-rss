@@ -667,6 +667,7 @@
     "https://www.sigmacomputing.com/blog/sigma-tables-public-beta",
     "https://www.sigmacomputing.com/blog/sigma-tenants-generally-available",
     "https://www.sigmacomputing.com/blog/sigma-tenants-is-the-future-of-enterprise-analytics",
+    "https://www.sigmacomputing.com/blog/sigma-terraform-provider",
     "https://www.sigmacomputing.com/blog/sigma-vs-power-bi-business-intelligence-comparison",
     "https://www.sigmacomputing.com/blog/sigma-vs-power-bi-data-analytics",
     "https://www.sigmacomputing.com/blog/sigma-vs-thoughtspot-embedded-analytics",
@@ -1141,6 +1142,15 @@
     "https://www.sigmacomputing.com/resources/webinars-and-events/zero-to-60-building-embedded-analytics-applications-powered-by-snowflake-and-sigma-video"
   ],
   "items": {
+    "https://www.sigmacomputing.com/blog/sigma-terraform-provider": {
+      "url": "https://www.sigmacomputing.com/blog/sigma-terraform-provider",
+      "title": "Sigma Terraform Provider: Manage Sigma as Code",
+      "description": "Manage Sigma users, teams, permissions, and connections with Terraform, so every admin change is reviewed, versioned, and easy to audit or roll back.",
+      "image": "https://cdn.sanity.io/images/9i48iita/production/b42c1e0a6c5358600e2079293146a0f5c8b48aeb-1920x1080.png?rect=0,39,1920,1003&w=1200&h=627&fit=crop&auto=format",
+      "category": "Product Updates",
+      "first_seen": "2026-12-05T02:50:16.576152+00:00",
+      "pub_date": "2026-12-04T00:00:00+00:00"
+    },
     "https://www.sigmacomputing.com/resources/webinars-and-events/level-up-live-or-intro-to-sigma": {
       "url": "https://www.sigmacomputing.com/resources/webinars-and-events/level-up-live-or-intro-to-sigma",
       "title": "Level-Up, LIVE! | Intro to Sigma",
@@ -1581,15 +1591,6 @@
       "category": "Company & Customers",
       "first_seen": "2026-10-16T23:24:12.789099+00:00",
       "pub_date": "2026-10-16T00:00:00+00:00"
-    },
-    "https://www.sigmacomputing.com/blog/what-is-manufacturing-analytics": {
-      "url": "https://www.sigmacomputing.com/blog/what-is-manufacturing-analytics",
-      "title": "What is manufacturing analytics? Benefits and use cases",
-      "description": "Manufacturing analytics turns scattered production data into decisions. Learn benefits, use cases, and how AI agents extend it.",
-      "image": "https://cdn.sanity.io/images/9i48iita/production/19ddf2bbd446ff8d8c5b30fe892be4505338c12a-2400x1300.png?rect=0,23,2400,1254&w=1200&h=627&fit=crop&auto=format",
-      "category": "Fundamentals",
-      "first_seen": "2026-10-14T21:30:26.784385+00:00",
-      "pub_date": "2026-10-14T00:00:00+00:00"
     }
   }
 }

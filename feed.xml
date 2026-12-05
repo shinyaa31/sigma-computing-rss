@@ -5,8 +5,17 @@
     <link>https://www.sigmacomputing.com/blog</link>
     <description>sitemap.xmlから生成した非公式RSSフィードです。</description>
     <language>en</language>
-    <lastBuildDate>Fri, 04 Dec 2026 20:37:38 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 02:50:16 +0000</lastBuildDate>
     <atom:link href="https://shinyaa31.github.io/sigma-computing-rss/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Sigma Terraform Provider: Manage Sigma as Code</title>
+      <link>https://www.sigmacomputing.com/blog/sigma-terraform-provider</link>
+      <guid isPermaLink="true">https://www.sigmacomputing.com/blog/sigma-terraform-provider</guid>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Manage Sigma users, teams, permissions, and connections with Terraform, so every admin change is reviewed, versioned, and easy to audit or roll back.</description>
+      <category>Product Updates</category>
+      <enclosure url="https://cdn.sanity.io/images/9i48iita/production/b42c1e0a6c5358600e2079293146a0f5c8b48aeb-1920x1080.png?rect=0,39,1920,1003&amp;w=1200&amp;h=627&amp;fit=crop&amp;auto=format" type="image/png" length="0"/>
+    </item>
     <item>
       <title>Level-Up, LIVE! | Intro to Sigma</title>
       <link>https://www.sigmacomputing.com/resources/webinars-and-events/level-up-live-or-intro-to-sigma</link>
@@ -444,15 +453,6 @@
       <description>See how four PhD researchers spent a summer of innovation and applied engineering at Sigma AI Labs.</description>
       <category>Company &amp; Customers</category>
       <enclosure url="https://cdn.sanity.io/images/9i48iita/production/6d65677f2d4a2eebc5f4ab49653a1963476cf6ad-3840x2016.avif?rect=0,5,3840,2006&amp;w=1200&amp;h=627&amp;fit=crop&amp;auto=format" type="image/png" length="0"/>
-    </item>
-    <item>
-      <title>What is manufacturing analytics? Benefits and use cases</title>
-      <link>https://www.sigmacomputing.com/blog/what-is-manufacturing-analytics</link>
-      <guid isPermaLink="true">https://www.sigmacomputing.com/blog/what-is-manufacturing-analytics</guid>
-      <pubDate>Wed, 14 Oct 2026 00:00:00 +0000</pubDate>
-      <description>Manufacturing analytics turns scattered production data into decisions. Learn benefits, use cases, and how AI agents extend it.</description>
-      <category>Fundamentals</category>
-      <enclosure url="https://cdn.sanity.io/images/9i48iita/production/19ddf2bbd446ff8d8c5b30fe892be4505338c12a-2400x1300.png?rect=0,23,2400,1254&amp;w=1200&amp;h=627&amp;fit=crop&amp;auto=format" type="image/png" length="0"/>
     </item>
   </channel>
 </rss>
