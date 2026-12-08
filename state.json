@@ -462,6 +462,7 @@
     "https://www.sigmacomputing.com/blog/introducing-column-level-security-for-your-data",
     "https://www.sigmacomputing.com/blog/introducing-data-models",
     "https://www.sigmacomputing.com/blog/introducing-explore-mode-in-embedded-analytics",
+    "https://www.sigmacomputing.com/blog/introducing-input-columns",
     "https://www.sigmacomputing.com/blog/introducing-iterative-analysis-with-sigma-lookups",
     "https://www.sigmacomputing.com/blog/introducing-live-edit",
     "https://www.sigmacomputing.com/blog/introducing-sigma-agents",
@@ -1142,6 +1143,15 @@
     "https://www.sigmacomputing.com/resources/webinars-and-events/zero-to-60-building-embedded-analytics-applications-powered-by-snowflake-and-sigma-video"
   ],
   "items": {
+    "https://www.sigmacomputing.com/blog/introducing-input-columns": {
+      "url": "https://www.sigmacomputing.com/blog/introducing-input-columns",
+      "title": "Input columns in public beta: Add inputs to read-only tables",
+      "description": "Capture feedback, flags, and adjustments right beside your data using Input Columns, now in public beta with Sigma Tables.",
+      "image": "https://cdn.sanity.io/images/9i48iita/production/a8a0e03b49673a916329ec58b35c0199cd0529d2-2400x1260.png?rect=0,3,2400,1254&w=1200&h=627&fit=crop&auto=format",
+      "category": "Apps",
+      "first_seen": "2026-12-08T04:10:26.613815+00:00",
+      "pub_date": "2026-12-08T00:00:00+00:00"
+    },
     "https://www.sigmacomputing.com/blog/sigma-terraform-provider": {
       "url": "https://www.sigmacomputing.com/blog/sigma-terraform-provider",
       "title": "Sigma Terraform Provider: Manage Sigma as Code",
@@ -1582,15 +1592,6 @@
       "category": "Customer Webinar",
       "first_seen": "2026-10-19T20:30:09.700140+00:00",
       "pub_date": "2026-10-19T18:10:21+00:00"
-    },
-    "https://www.sigmacomputing.com/blog/ai-labs-summer-2026-interns": {
-      "url": "https://www.sigmacomputing.com/blog/ai-labs-summer-2026-interns",
-      "title": "Sigma AI Labs: Summer 2026 Intern Program Recap",
-      "description": "See how four PhD researchers spent a summer of innovation and applied engineering at Sigma AI Labs.",
-      "image": "https://cdn.sanity.io/images/9i48iita/production/6d65677f2d4a2eebc5f4ab49653a1963476cf6ad-3840x2016.avif?rect=0,5,3840,2006&w=1200&h=627&fit=crop&auto=format",
-      "category": "Company & Customers",
-      "first_seen": "2026-10-16T23:24:12.789099+00:00",
-      "pub_date": "2026-10-16T00:00:00+00:00"
     }
   }
 }
