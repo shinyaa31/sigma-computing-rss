@@ -44,6 +44,7 @@
     "https://www.sigmacomputing.com/blog/agile-analytics-provides-answers-for-daily-decision-making",
     "https://www.sigmacomputing.com/blog/agile-bi-reporting-workflows",
     "https://www.sigmacomputing.com/blog/ai-adoption-in-business-intelligence",
+    "https://www.sigmacomputing.com/blog/ai-agent-evaluation",
     "https://www.sigmacomputing.com/blog/ai-agent-write-access",
     "https://www.sigmacomputing.com/blog/ai-agents-automated-reporting",
     "https://www.sigmacomputing.com/blog/ai-agents-customer-support-success",
@@ -181,6 +182,7 @@
     "https://www.sigmacomputing.com/blog/choose-bi-tool",
     "https://www.sigmacomputing.com/blog/choosing-best-business-intelligence-tools",
     "https://www.sigmacomputing.com/blog/churn-prediction-ml-engine",
+    "https://www.sigmacomputing.com/blog/citizen-developer",
     "https://www.sigmacomputing.com/blog/classification-models",
     "https://www.sigmacomputing.com/blog/claude-dashboards",
     "https://www.sigmacomputing.com/blog/cloud-analytics",
@@ -257,6 +259,7 @@
     "https://www.sigmacomputing.com/blog/data-extract-costs",
     "https://www.sigmacomputing.com/blog/data-fatigue",
     "https://www.sigmacomputing.com/blog/data-forward-analytics-business-intelligence-trends-in-2022",
+    "https://www.sigmacomputing.com/blog/data-foundation-for-ai-agents",
     "https://www.sigmacomputing.com/blog/data-ingestion",
     "https://www.sigmacomputing.com/blog/data-integration-tools",
     "https://www.sigmacomputing.com/blog/data-knowledge-documentation",
@@ -442,6 +445,7 @@
     "https://www.sigmacomputing.com/blog/how-to-transform-security-analytics-with-sigma-and-snowflake",
     "https://www.sigmacomputing.com/blog/hr-analytics",
     "https://www.sigmacomputing.com/blog/human-experience-data-analytics",
+    "https://www.sigmacomputing.com/blog/human-in-the-loop-ai-agents",
     "https://www.sigmacomputing.com/blog/hyper-personalization",
     "https://www.sigmacomputing.com/blog/identify-your-highest-value-shoppers-for-maximum-profitability",
     "https://www.sigmacomputing.com/blog/implementing-a-crash-resistant-socket-io-service-without-sticky-routing",
@@ -523,6 +527,7 @@
     "https://www.sigmacomputing.com/blog/modern-data-stack-guide",
     "https://www.sigmacomputing.com/blog/modern-security-risk-program-snowflake-sigma",
     "https://www.sigmacomputing.com/blog/motherduck-connection-public-beta",
+    "https://www.sigmacomputing.com/blog/multi-agent-orchestration",
     "https://www.sigmacomputing.com/blog/natural-language-processing-nlp",
     "https://www.sigmacomputing.com/blog/navigating-key-data-and-ai-trends-at-databricks-data-and-ai-summit-2024",
     "https://www.sigmacomputing.com/blog/new-in-sigma-august-2026",
@@ -588,6 +593,7 @@
     "https://www.sigmacomputing.com/blog/rip-on-prem-bi-time-to-bury-the-past-and-build-better",
     "https://www.sigmacomputing.com/blog/roi-custom-data-apps",
     "https://www.sigmacomputing.com/blog/role-based-access-control-rbac",
+    "https://www.sigmacomputing.com/blog/row-level-security-for-ai-agents",
     "https://www.sigmacomputing.com/blog/saas-analytics",
     "https://www.sigmacomputing.com/blog/saas-sprawl",
     "https://www.sigmacomputing.com/blog/sales-analytics",
@@ -767,6 +773,7 @@
     "https://www.sigmacomputing.com/blog/veronica-beard-slashes-acquisition-costs-and-boosts-return-on-ad-spend-with-sigma",
     "https://www.sigmacomputing.com/blog/vertical-ai-agents",
     "https://www.sigmacomputing.com/blog/vibe-code-governance",
+    "https://www.sigmacomputing.com/blog/vibe-coded-dashboards",
     "https://www.sigmacomputing.com/blog/vibe-coding-analytics-platform",
     "https://www.sigmacomputing.com/blog/visual-data-exploration-potential",
     "https://www.sigmacomputing.com/blog/visualize-location-data-with-sigma-maps",
@@ -1164,6 +1171,69 @@
       "first_seen": "2026-12-09T20:28:25.358799+00:00",
       "pub_date": "2026-12-09T00:00:00+00:00"
     },
+    "https://www.sigmacomputing.com/blog/multi-agent-orchestration": {
+      "url": "https://www.sigmacomputing.com/blog/multi-agent-orchestration",
+      "title": "Multi-agent orchestration: How analytics agents work",
+      "description": "Multi-agent orchestration splits analytics work across warehouse agents and tools. See how context, permissions, and costs stay under control.",
+      "image": "https://cdn.sanity.io/images/9i48iita/production/882b75ae20fd16f130997173eae832a3b0d5f4cf-2400x1260.webp?rect=0,3,2400,1254&w=1200&h=627&fit=crop&auto=format",
+      "category": "Fundamentals",
+      "first_seen": "2026-12-10T09:19:35.058493+00:00",
+      "pub_date": "2026-12-09T00:00:00+00:00"
+    },
+    "https://www.sigmacomputing.com/blog/human-in-the-loop-ai-agents": {
+      "url": "https://www.sigmacomputing.com/blog/human-in-the-loop-ai-agents",
+      "title": "Human-in-the-loop AI agents: When to require approval",
+      "description": "Human-in-the-loop AI agents pause before risky actions. See which analytics agent actions can run alone and which need a person's sign-off first.",
+      "image": "https://cdn.sanity.io/images/9i48iita/production/5bf04b6c38b923ae66eca72ac6806cd7ce680a9c-2400x1260.webp?rect=0,3,2400,1254&w=1200&h=627&fit=crop&auto=format",
+      "category": "Fundamentals",
+      "first_seen": "2026-12-10T09:19:36.504626+00:00",
+      "pub_date": "2026-12-09T00:00:00+00:00"
+    },
+    "https://www.sigmacomputing.com/blog/row-level-security-for-ai-agents": {
+      "url": "https://www.sigmacomputing.com/blog/row-level-security-for-ai-agents",
+      "title": "Row-level security for AI agents: How to enforce it",
+      "description": "Row-level security for AI agents holds when each query carries the user's identity. See how to pass it, enforce warehouse policies, and test it.",
+      "image": "https://cdn.sanity.io/images/9i48iita/production/7725a57058467eb45ec77fd48b455a182d498559-2400x1260.webp?rect=0,3,2400,1254&w=1200&h=627&fit=crop&auto=format",
+      "category": "Fundamentals",
+      "first_seen": "2026-12-10T09:19:37.863131+00:00",
+      "pub_date": "2026-12-09T00:00:00+00:00"
+    },
+    "https://www.sigmacomputing.com/blog/vibe-coded-dashboards": {
+      "url": "https://www.sigmacomputing.com/blog/vibe-coded-dashboards",
+      "title": "Vibe-coded dashboards: How to govern a Claude prototype",
+      "description": "Learn when to move a vibe-coded Claude dashboard onto governed data, how Send to Sigma works, and 5 practices that keep your prototypes trustworthy.",
+      "image": "https://cdn.sanity.io/images/9i48iita/production/0d9b2144492616e8831c876c12d4057580a302ad-2400x1260.webp?rect=0,3,2400,1254&w=1200&h=627&fit=crop&auto=format",
+      "category": "Fundamentals",
+      "first_seen": "2026-12-10T09:19:39.399022+00:00",
+      "pub_date": "2026-12-09T00:00:00+00:00"
+    },
+    "https://www.sigmacomputing.com/blog/ai-agent-evaluation": {
+      "url": "https://www.sigmacomputing.com/blog/ai-agent-evaluation",
+      "title": "AI agent evaluation: How to test analytics agents",
+      "description": "AI agent evaluation catches wrong metrics, leaked rows, and shifting answers before launch. Test analytics agents with known answers and gates.",
+      "image": "https://cdn.sanity.io/images/9i48iita/production/dae2e45a276366243242dff9e3e29bbc359087c6-2400x1260.webp?rect=0,3,2400,1254&w=1200&h=627&fit=crop&auto=format",
+      "category": "Fundamentals",
+      "first_seen": "2026-12-10T09:19:40.664228+00:00",
+      "pub_date": "2026-12-09T00:00:00+00:00"
+    },
+    "https://www.sigmacomputing.com/blog/data-foundation-for-ai-agents": {
+      "url": "https://www.sigmacomputing.com/blog/data-foundation-for-ai-agents",
+      "title": "Data foundation for AI agents: 4 layers to get it right",
+      "description": "Wrong or inconsistent agent answers trace back to context. Learn the 4 layers of a data foundation for AI agents and how to build one.",
+      "image": "https://cdn.sanity.io/images/9i48iita/production/052ffb041af78679851f800dba3a5a55f61ffc85-2400x1260.webp?rect=0,3,2400,1254&w=1200&h=627&fit=crop&auto=format",
+      "category": "Fundamentals",
+      "first_seen": "2026-12-10T09:19:42.392707+00:00",
+      "pub_date": "2026-12-09T00:00:00+00:00"
+    },
+    "https://www.sigmacomputing.com/blog/citizen-developer": {
+      "url": "https://www.sigmacomputing.com/blog/citizen-developer",
+      "title": "Citizen developer: When business teams can build apps",
+      "description": "Business teams can build apps when IT sanctions the platform and governs data. See where citizen developers succeed and when to bring in engineers.",
+      "image": "https://cdn.sanity.io/images/9i48iita/production/5fb7c12f9d0dedc49872bdc4b4a949418d4de25d-2400x1260.webp?rect=0,3,2400,1254&w=1200&h=627&fit=crop&auto=format",
+      "category": "Fundamentals",
+      "first_seen": "2026-12-10T09:19:43.752043+00:00",
+      "pub_date": "2026-12-09T00:00:00+00:00"
+    },
     "https://www.sigmacomputing.com/blog/introducing-input-columns": {
       "url": "https://www.sigmacomputing.com/blog/introducing-input-columns",
       "title": "Input columns in public beta: Add inputs to read-only tables",
@@ -1532,69 +1602,6 @@
       "category": "Fundamentals",
       "first_seen": "2026-11-02T21:38:09.613754+00:00",
       "pub_date": "2026-11-02T00:00:00+00:00"
-    },
-    "https://www.sigmacomputing.com/blog/sigma-snowflake-interactive-analytics": {
-      "url": "https://www.sigmacomputing.com/blog/sigma-snowflake-interactive-analytics",
-      "title": "Serve high-concurrency Sigma dashboards with Snowflake interactive analytics",
-      "description": "See how routing one Sigma workbook to a Snowflake interactive warehouse gives thousands of users low-latency filters and drilldowns without extracts.",
-      "image": "https://cdn.sanity.io/images/9i48iita/production/18b5f47468188682f809925a4d7e64070ef7efab-2400x1260.png?rect=0,3,2400,1254&w=1200&h=627&fit=crop&auto=format",
-      "category": "Company & Customers",
-      "first_seen": "2026-11-03T23:07:18.504819+00:00",
-      "pub_date": "2026-11-02T00:00:00+00:00"
-    },
-    "https://www.sigmacomputing.com/blog/new-in-sigma-october-2026": {
-      "url": "https://www.sigmacomputing.com/blog/new-in-sigma-october-2026",
-      "title": "New in Sigma October 2026: Build Mode & Claude | Sigma",
-      "description": "See what shipped in Sigma in October: dashboards built from a description, Claude prototypes finished in Sigma, live Excel forecasts, and report bursting.",
-      "image": "https://cdn.sanity.io/images/9i48iita/production/14e142380d280db83c297c1d84ab548107e748f5-3840x2016.png?rect=0,5,3840,2006&w=1200&h=627&fit=crop&auto=format",
-      "category": "Product Updates",
-      "first_seen": "2026-10-30T17:55:22.947179+00:00",
-      "pub_date": "2026-10-30T00:00:00+00:00"
-    },
-    "https://www.sigmacomputing.com/blog/sigma-pci-dss-level-1-compliant": {
-      "url": "https://www.sigmacomputing.com/blog/sigma-pci-dss-level-1-compliant",
-      "title": "Sigma is now PCI DSS Level 1 compliant",
-      "description": "See which payment card workflows financial services teams can run on Sigma, and how to request our PCI DSS Attestation of Compliance.",
-      "image": "https://cdn.sanity.io/images/9i48iita/production/2f472cbd80e325d8866615cbdcd8e416403abd16-2400x1256.avif?rect=0,1,2400,1254&w=1200&h=627&fit=crop&auto=format",
-      "category": "Company & Customers",
-      "first_seen": "2026-10-29T00:43:32.511734+00:00",
-      "pub_date": "2026-10-28T00:00:00+00:00"
-    },
-    "https://www.sigmacomputing.com/blog/sigmaverse-app-game-storefront": {
-      "url": "https://www.sigmacomputing.com/blog/sigmaverse-app-game-storefront",
-      "title": "How We Built a Game Storefront in Sigma: SigmaVerse",
-      "description": "Learn how Sigma writeback and plugins power live multi-user apps and Stripe payments, with patterns for marketplaces, chat, and transaction tracking.",
-      "image": "https://cdn.sanity.io/images/9i48iita/production/bc1b9acf0886ba7f2bfc63a9d7612485a5fabd0c-4600x2320.avif?rect=80,0,4440,2320&w=1200&h=627&fit=crop&auto=format",
-      "category": "Engineering",
-      "first_seen": "2026-10-27T22:02:03.133431+00:00",
-      "pub_date": "2026-10-27T00:00:00+00:00"
-    },
-    "https://www.sigmacomputing.com/blog/sigma-assistant-cheaper-faster": {
-      "url": "https://www.sigmacomputing.com/blog/sigma-assistant-cheaper-faster",
-      "title": "How we rebuilt Sigma’s AI agent to be cheaper and faster for customers",
-      "description": "Learn how replacing subagents with a coding agent and a typed Python SDK made Sigma Assistant build mode 3x faster on app builds at a third of the cost.",
-      "image": "https://cdn.sanity.io/images/9i48iita/production/286b10b08bf0cb26bf0a7829a9ff7bb7380fcd37-3840x2160.avif?rect=0,77,3840,2006&w=1200&h=627&fit=crop&auto=format",
-      "category": "Engineering",
-      "first_seen": "2026-10-22T21:25:00.483771+00:00",
-      "pub_date": "2026-10-22T00:00:00+00:00"
-    },
-    "https://www.sigmacomputing.com/blog/vibe-coding-analytics-platform": {
-      "url": "https://www.sigmacomputing.com/blog/vibe-coding-analytics-platform",
-      "title": "Can you vibe code your own Sigma alternative? Why AI plus a data warehouse is not enough",
-      "description": "Vibe coding an analytics app on your data warehouse is easy. Learn what an AI analytics platform needs before thousands of people rely on it.",
-      "image": "https://cdn.sanity.io/images/9i48iita/production/ffce5cb7c08f9d6ea87374cad5feef05bf67d4a5-2400x1300.png?rect=0,23,2400,1254&w=1200&h=627&fit=crop&auto=format",
-      "category": "AI & Agents",
-      "first_seen": "2026-10-22T04:18:02.425585+00:00",
-      "pub_date": "2026-10-21T00:00:00+00:00"
-    },
-    "https://www.sigmacomputing.com/blog/excel-to-sigma-migration-skill": {
-      "url": "https://www.sigmacomputing.com/blog/excel-to-sigma-migration-skill",
-      "title": "Introducing the Excel migration skill: Turn a spreadsheet forecast into a live Sigma app",
-      "description": "Migrate Excel forecasts to Sigma with editable assumptions, connected calculations, and verification against the original workbook.",
-      "image": "https://cdn.sanity.io/images/9i48iita/production/9d774c395ad292f6e882c9e1dd869267a2560583-2400x1260.png?rect=0,3,2400,1254&w=1200&h=627&fit=crop&auto=format",
-      "category": "Product Updates",
-      "first_seen": "2026-10-23T16:52:10.664340+00:00",
-      "pub_date": "2026-10-21T00:00:00+00:00"
     }
   }
 }

@@ -5,7 +5,7 @@
     <link>https://www.sigmacomputing.com/blog</link>
     <description>sitemap.xmlから生成した非公式RSSフィードです。</description>
     <language>en</language>
-    <lastBuildDate>Wed, 09 Dec 2026 20:28:27 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 09:19:44 +0000</lastBuildDate>
     <atom:link href="https://shinyaa31.github.io/sigma-computing-rss/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
       <title>Embedded analytics that scales: 3 use cases with results</title>
@@ -24,6 +24,69 @@
       <description>Learn how Sigma built a customer data platform on Snowflake data, then tracked what one email did to feature usage in the 30 days after the send.</description>
       <category>Inside Sigma</category>
       <enclosure url="https://cdn.sanity.io/images/9i48iita/production/4b8c3f3b6d70f8a756bd07cfddceae23a736bd0b-2400x1260.png?rect=0,3,2400,1254&amp;w=1200&amp;h=627&amp;fit=crop&amp;auto=format" type="image/png" length="0"/>
+    </item>
+    <item>
+      <title>Multi-agent orchestration: How analytics agents work</title>
+      <link>https://www.sigmacomputing.com/blog/multi-agent-orchestration</link>
+      <guid isPermaLink="true">https://www.sigmacomputing.com/blog/multi-agent-orchestration</guid>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Multi-agent orchestration splits analytics work across warehouse agents and tools. See how context, permissions, and costs stay under control.</description>
+      <category>Fundamentals</category>
+      <enclosure url="https://cdn.sanity.io/images/9i48iita/production/882b75ae20fd16f130997173eae832a3b0d5f4cf-2400x1260.webp?rect=0,3,2400,1254&amp;w=1200&amp;h=627&amp;fit=crop&amp;auto=format" type="image/png" length="0"/>
+    </item>
+    <item>
+      <title>Human-in-the-loop AI agents: When to require approval</title>
+      <link>https://www.sigmacomputing.com/blog/human-in-the-loop-ai-agents</link>
+      <guid isPermaLink="true">https://www.sigmacomputing.com/blog/human-in-the-loop-ai-agents</guid>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Human-in-the-loop AI agents pause before risky actions. See which analytics agent actions can run alone and which need a person's sign-off first.</description>
+      <category>Fundamentals</category>
+      <enclosure url="https://cdn.sanity.io/images/9i48iita/production/5bf04b6c38b923ae66eca72ac6806cd7ce680a9c-2400x1260.webp?rect=0,3,2400,1254&amp;w=1200&amp;h=627&amp;fit=crop&amp;auto=format" type="image/png" length="0"/>
+    </item>
+    <item>
+      <title>Row-level security for AI agents: How to enforce it</title>
+      <link>https://www.sigmacomputing.com/blog/row-level-security-for-ai-agents</link>
+      <guid isPermaLink="true">https://www.sigmacomputing.com/blog/row-level-security-for-ai-agents</guid>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Row-level security for AI agents holds when each query carries the user's identity. See how to pass it, enforce warehouse policies, and test it.</description>
+      <category>Fundamentals</category>
+      <enclosure url="https://cdn.sanity.io/images/9i48iita/production/7725a57058467eb45ec77fd48b455a182d498559-2400x1260.webp?rect=0,3,2400,1254&amp;w=1200&amp;h=627&amp;fit=crop&amp;auto=format" type="image/png" length="0"/>
+    </item>
+    <item>
+      <title>Vibe-coded dashboards: How to govern a Claude prototype</title>
+      <link>https://www.sigmacomputing.com/blog/vibe-coded-dashboards</link>
+      <guid isPermaLink="true">https://www.sigmacomputing.com/blog/vibe-coded-dashboards</guid>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Learn when to move a vibe-coded Claude dashboard onto governed data, how Send to Sigma works, and 5 practices that keep your prototypes trustworthy.</description>
+      <category>Fundamentals</category>
+      <enclosure url="https://cdn.sanity.io/images/9i48iita/production/0d9b2144492616e8831c876c12d4057580a302ad-2400x1260.webp?rect=0,3,2400,1254&amp;w=1200&amp;h=627&amp;fit=crop&amp;auto=format" type="image/png" length="0"/>
+    </item>
+    <item>
+      <title>AI agent evaluation: How to test analytics agents</title>
+      <link>https://www.sigmacomputing.com/blog/ai-agent-evaluation</link>
+      <guid isPermaLink="true">https://www.sigmacomputing.com/blog/ai-agent-evaluation</guid>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+      <description>AI agent evaluation catches wrong metrics, leaked rows, and shifting answers before launch. Test analytics agents with known answers and gates.</description>
+      <category>Fundamentals</category>
+      <enclosure url="https://cdn.sanity.io/images/9i48iita/production/dae2e45a276366243242dff9e3e29bbc359087c6-2400x1260.webp?rect=0,3,2400,1254&amp;w=1200&amp;h=627&amp;fit=crop&amp;auto=format" type="image/png" length="0"/>
+    </item>
+    <item>
+      <title>Data foundation for AI agents: 4 layers to get it right</title>
+      <link>https://www.sigmacomputing.com/blog/data-foundation-for-ai-agents</link>
+      <guid isPermaLink="true">https://www.sigmacomputing.com/blog/data-foundation-for-ai-agents</guid>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Wrong or inconsistent agent answers trace back to context. Learn the 4 layers of a data foundation for AI agents and how to build one.</description>
+      <category>Fundamentals</category>
+      <enclosure url="https://cdn.sanity.io/images/9i48iita/production/052ffb041af78679851f800dba3a5a55f61ffc85-2400x1260.webp?rect=0,3,2400,1254&amp;w=1200&amp;h=627&amp;fit=crop&amp;auto=format" type="image/png" length="0"/>
+    </item>
+    <item>
+      <title>Citizen developer: When business teams can build apps</title>
+      <link>https://www.sigmacomputing.com/blog/citizen-developer</link>
+      <guid isPermaLink="true">https://www.sigmacomputing.com/blog/citizen-developer</guid>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Business teams can build apps when IT sanctions the platform and governs data. See where citizen developers succeed and when to bring in engineers.</description>
+      <category>Fundamentals</category>
+      <enclosure url="https://cdn.sanity.io/images/9i48iita/production/5fb7c12f9d0dedc49872bdc4b4a949418d4de25d-2400x1260.webp?rect=0,3,2400,1254&amp;w=1200&amp;h=627&amp;fit=crop&amp;auto=format" type="image/png" length="0"/>
     </item>
     <item>
       <title>Input columns in public beta: Add inputs to read-only tables</title>
@@ -393,69 +456,6 @@
       <description>Learn how AI agents for supply chain and demand planning detect deviations, adjust forecasts, and execute reorders with guardrails, audit trails, and live warehouse data.</description>
       <category>Fundamentals</category>
       <enclosure url="https://cdn.sanity.io/images/9i48iita/production/50355d4b3e6a97f05529223c7fbfbdf5fd04e47a-2400x1300.png?rect=0,23,2400,1254&amp;w=1200&amp;h=627&amp;fit=crop&amp;auto=format" type="image/png" length="0"/>
-    </item>
-    <item>
-      <title>Serve high-concurrency Sigma dashboards with Snowflake interactive analytics</title>
-      <link>https://www.sigmacomputing.com/blog/sigma-snowflake-interactive-analytics</link>
-      <guid isPermaLink="true">https://www.sigmacomputing.com/blog/sigma-snowflake-interactive-analytics</guid>
-      <pubDate>Mon, 02 Nov 2026 00:00:00 +0000</pubDate>
-      <description>See how routing one Sigma workbook to a Snowflake interactive warehouse gives thousands of users low-latency filters and drilldowns without extracts.</description>
-      <category>Company &amp; Customers</category>
-      <enclosure url="https://cdn.sanity.io/images/9i48iita/production/18b5f47468188682f809925a4d7e64070ef7efab-2400x1260.png?rect=0,3,2400,1254&amp;w=1200&amp;h=627&amp;fit=crop&amp;auto=format" type="image/png" length="0"/>
-    </item>
-    <item>
-      <title>New in Sigma October 2026: Build Mode &amp; Claude | Sigma</title>
-      <link>https://www.sigmacomputing.com/blog/new-in-sigma-october-2026</link>
-      <guid isPermaLink="true">https://www.sigmacomputing.com/blog/new-in-sigma-october-2026</guid>
-      <pubDate>Fri, 30 Oct 2026 00:00:00 +0000</pubDate>
-      <description>See what shipped in Sigma in October: dashboards built from a description, Claude prototypes finished in Sigma, live Excel forecasts, and report bursting.</description>
-      <category>Product Updates</category>
-      <enclosure url="https://cdn.sanity.io/images/9i48iita/production/14e142380d280db83c297c1d84ab548107e748f5-3840x2016.png?rect=0,5,3840,2006&amp;w=1200&amp;h=627&amp;fit=crop&amp;auto=format" type="image/png" length="0"/>
-    </item>
-    <item>
-      <title>Sigma is now PCI DSS Level 1 compliant</title>
-      <link>https://www.sigmacomputing.com/blog/sigma-pci-dss-level-1-compliant</link>
-      <guid isPermaLink="true">https://www.sigmacomputing.com/blog/sigma-pci-dss-level-1-compliant</guid>
-      <pubDate>Wed, 28 Oct 2026 00:00:00 +0000</pubDate>
-      <description>See which payment card workflows financial services teams can run on Sigma, and how to request our PCI DSS Attestation of Compliance.</description>
-      <category>Company &amp; Customers</category>
-      <enclosure url="https://cdn.sanity.io/images/9i48iita/production/2f472cbd80e325d8866615cbdcd8e416403abd16-2400x1256.avif?rect=0,1,2400,1254&amp;w=1200&amp;h=627&amp;fit=crop&amp;auto=format" type="image/png" length="0"/>
-    </item>
-    <item>
-      <title>How We Built a Game Storefront in Sigma: SigmaVerse</title>
-      <link>https://www.sigmacomputing.com/blog/sigmaverse-app-game-storefront</link>
-      <guid isPermaLink="true">https://www.sigmacomputing.com/blog/sigmaverse-app-game-storefront</guid>
-      <pubDate>Tue, 27 Oct 2026 00:00:00 +0000</pubDate>
-      <description>Learn how Sigma writeback and plugins power live multi-user apps and Stripe payments, with patterns for marketplaces, chat, and transaction tracking.</description>
-      <category>Engineering</category>
-      <enclosure url="https://cdn.sanity.io/images/9i48iita/production/bc1b9acf0886ba7f2bfc63a9d7612485a5fabd0c-4600x2320.avif?rect=80,0,4440,2320&amp;w=1200&amp;h=627&amp;fit=crop&amp;auto=format" type="image/png" length="0"/>
-    </item>
-    <item>
-      <title>How we rebuilt Sigma’s AI agent to be cheaper and faster for customers</title>
-      <link>https://www.sigmacomputing.com/blog/sigma-assistant-cheaper-faster</link>
-      <guid isPermaLink="true">https://www.sigmacomputing.com/blog/sigma-assistant-cheaper-faster</guid>
-      <pubDate>Thu, 22 Oct 2026 00:00:00 +0000</pubDate>
-      <description>Learn how replacing subagents with a coding agent and a typed Python SDK made Sigma Assistant build mode 3x faster on app builds at a third of the cost.</description>
-      <category>Engineering</category>
-      <enclosure url="https://cdn.sanity.io/images/9i48iita/production/286b10b08bf0cb26bf0a7829a9ff7bb7380fcd37-3840x2160.avif?rect=0,77,3840,2006&amp;w=1200&amp;h=627&amp;fit=crop&amp;auto=format" type="image/png" length="0"/>
-    </item>
-    <item>
-      <title>Can you vibe code your own Sigma alternative? Why AI plus a data warehouse is not enough</title>
-      <link>https://www.sigmacomputing.com/blog/vibe-coding-analytics-platform</link>
-      <guid isPermaLink="true">https://www.sigmacomputing.com/blog/vibe-coding-analytics-platform</guid>
-      <pubDate>Wed, 21 Oct 2026 00:00:00 +0000</pubDate>
-      <description>Vibe coding an analytics app on your data warehouse is easy. Learn what an AI analytics platform needs before thousands of people rely on it.</description>
-      <category>AI &amp; Agents</category>
-      <enclosure url="https://cdn.sanity.io/images/9i48iita/production/ffce5cb7c08f9d6ea87374cad5feef05bf67d4a5-2400x1300.png?rect=0,23,2400,1254&amp;w=1200&amp;h=627&amp;fit=crop&amp;auto=format" type="image/png" length="0"/>
-    </item>
-    <item>
-      <title>Introducing the Excel migration skill: Turn a spreadsheet forecast into a live Sigma app</title>
-      <link>https://www.sigmacomputing.com/blog/excel-to-sigma-migration-skill</link>
-      <guid isPermaLink="true">https://www.sigmacomputing.com/blog/excel-to-sigma-migration-skill</guid>
-      <pubDate>Wed, 21 Oct 2026 00:00:00 +0000</pubDate>
-      <description>Migrate Excel forecasts to Sigma with editable assumptions, connected calculations, and verification against the original workbook.</description>
-      <category>Product Updates</category>
-      <enclosure url="https://cdn.sanity.io/images/9i48iita/production/9d774c395ad292f6e882c9e1dd869267a2560583-2400x1260.png?rect=0,3,2400,1254&amp;w=1200&amp;h=627&amp;fit=crop&amp;auto=format" type="image/png" length="0"/>
     </item>
   </channel>
 </rss>
