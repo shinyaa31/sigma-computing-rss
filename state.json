@@ -82,6 +82,7 @@
     "https://www.sigmacomputing.com/blog/ai-powered-analytics",
     "https://www.sigmacomputing.com/blog/ai-powered-embedded-analytics",
     "https://www.sigmacomputing.com/blog/ai-powered-supply-chain-analytics",
+    "https://www.sigmacomputing.com/blog/ai-provider-policies-budgets",
     "https://www.sigmacomputing.com/blog/ai-replacing-saas",
     "https://www.sigmacomputing.com/blog/ai-spreadsheets",
     "https://www.sigmacomputing.com/blog/ai-strategy-data-strategy",
@@ -1154,6 +1155,15 @@
     "https://www.sigmacomputing.com/resources/webinars-and-events/zero-to-60-building-embedded-analytics-applications-powered-by-snowflake-and-sigma-video"
   ],
   "items": {
+    "https://www.sigmacomputing.com/blog/ai-provider-policies-budgets": {
+      "url": "https://www.sigmacomputing.com/blog/ai-provider-policies-budgets",
+      "title": "Govern AI and manage costs: Set AI policies and budgets across every team",
+      "description": "See how Sigma admins assign AI providers and models by team and set monthly AI Budgets to keep spend predictable, now generally available.",
+      "image": "https://cdn.sanity.io/images/9i48iita/production/9384a44b810098d3fb037d4d0d90f6017f1516ba-2400x1260.png?rect=0,3,2400,1254&w=1200&h=627&fit=crop&auto=format",
+      "category": "Product Updates",
+      "first_seen": "2026-12-17T05:29:49.578841+00:00",
+      "pub_date": "2026-12-17T00:00:00+00:00"
+    },
     "https://www.sigmacomputing.com/blog/sigma-plugin-claude": {
       "url": "https://www.sigmacomputing.com/blog/sigma-plugin-claude",
       "title": "The Sigma plugin is now in the Claude Marketplace",
@@ -1594,15 +1604,6 @@
       "category": "Product Updates",
       "first_seen": "2026-11-03T16:56:29.508709+00:00",
       "pub_date": "2026-11-03T00:00:00+00:00"
-    },
-    "https://www.sigmacomputing.com/resources/webinars-and-events/get-up-and-running-with-sigma-mcp-and-sigma-cli": {
-      "url": "https://www.sigmacomputing.com/resources/webinars-and-events/get-up-and-running-with-sigma-mcp-and-sigma-cli",
-      "title": "Get connected. Get configured. Start building.",
-      "description": "Get connected. Get configured. Start building.",
-      "image": "https://cdn.sanity.io/images/9i48iita/production/eb7d66fbc75a1108520a360de9320ebc6c54b7c0-2400x1256.png?rect=0,1,2400,1254&w=1200&h=627&fit=crop&auto=format",
-      "category": "Webinars & Events",
-      "first_seen": "2026-11-02T21:38:08.243721+00:00",
-      "pub_date": "2026-11-02T19:39:12+00:00"
     }
   }
 }

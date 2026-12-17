@@ -5,8 +5,17 @@
     <link>https://www.sigmacomputing.com/blog</link>
     <description>sitemap.xmlから生成した非公式RSSフィードです。</description>
     <language>en</language>
-    <lastBuildDate>Wed, 16 Dec 2026 23:55:16 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 05:29:50 +0000</lastBuildDate>
     <atom:link href="https://shinyaa31.github.io/sigma-computing-rss/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Govern AI and manage costs: Set AI policies and budgets across every team</title>
+      <link>https://www.sigmacomputing.com/blog/ai-provider-policies-budgets</link>
+      <guid isPermaLink="true">https://www.sigmacomputing.com/blog/ai-provider-policies-budgets</guid>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
+      <description>See how Sigma admins assign AI providers and models by team and set monthly AI Budgets to keep spend predictable, now generally available.</description>
+      <category>Product Updates</category>
+      <enclosure url="https://cdn.sanity.io/images/9i48iita/production/9384a44b810098d3fb037d4d0d90f6017f1516ba-2400x1260.png?rect=0,3,2400,1254&amp;w=1200&amp;h=627&amp;fit=crop&amp;auto=format" type="image/png" length="0"/>
+    </item>
     <item>
       <title>The Sigma plugin is now in the Claude Marketplace</title>
       <link>https://www.sigmacomputing.com/blog/sigma-plugin-claude</link>
@@ -447,15 +456,6 @@
       <description>Build apps on Sigma Tables, editable warehouse tables that workbooks and outside systems share, now with input columns and audit logs.</description>
       <category>Product Updates</category>
       <enclosure url="https://cdn.sanity.io/images/9i48iita/production/19ef1ab299a6a4af273c04b7f18036db08adec3c-2676x1500.png?rect=0,51,2676,1398&amp;w=1200&amp;h=627&amp;fit=crop&amp;auto=format" type="image/png" length="0"/>
-    </item>
-    <item>
-      <title>Get connected. Get configured. Start building.</title>
-      <link>https://www.sigmacomputing.com/resources/webinars-and-events/get-up-and-running-with-sigma-mcp-and-sigma-cli</link>
-      <guid isPermaLink="true">https://www.sigmacomputing.com/resources/webinars-and-events/get-up-and-running-with-sigma-mcp-and-sigma-cli</guid>
-      <pubDate>Mon, 02 Nov 2026 19:39:12 +0000</pubDate>
-      <description>Get connected. Get configured. Start building.</description>
-      <category>Webinars &amp; Events</category>
-      <enclosure url="https://cdn.sanity.io/images/9i48iita/production/eb7d66fbc75a1108520a360de9320ebc6c54b7c0-2400x1256.png?rect=0,1,2400,1254&amp;w=1200&amp;h=627&amp;fit=crop&amp;auto=format" type="image/png" length="0"/>
     </item>
   </channel>
 </rss>
