@@ -5,8 +5,17 @@
     <link>https://www.sigmacomputing.com/blog</link>
     <description>sitemap.xmlから生成した非公式RSSフィードです。</description>
     <language>en</language>
-    <lastBuildDate>Tue, 22 Dec 2026 16:35:25 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 22:54:00 +0000</lastBuildDate>
     <atom:link href="https://shinyaa31.github.io/sigma-computing-rss/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Join the livestream to bring Claude Dashboards, Apps &amp; Skills into Sigma</title>
+      <link>https://www.sigmacomputing.com/resources/webinars-and-events/bring-your-claude-dashboards-apps-and-skills-to-life-in-sigma</link>
+      <guid isPermaLink="true">https://www.sigmacomputing.com/resources/webinars-and-events/bring-your-claude-dashboards-apps-and-skills-to-life-in-sigma</guid>
+      <pubDate>Tue, 22 Dec 2026 20:24:02 +0000</pubDate>
+      <description>Learn how to turn Claude artifacts like dashboards, apps, and skills into Sigma apps powered by live, governed warehouse data.</description>
+      <category>Webinars &amp; Events</category>
+      <enclosure url="https://cdn.sanity.io/images/9i48iita/production/07cb7cb1ce9e283dc396a69003ce7020898a67ad-1200x628.png?rect=0,1,1200,627&amp;w=1200&amp;h=627&amp;fit=crop&amp;auto=format" type="image/png" length="0"/>
+    </item>
     <item>
       <title>Govern AI and manage costs: Set AI policies and budgets across every team</title>
       <link>https://www.sigmacomputing.com/blog/ai-provider-policies-budgets</link>
@@ -447,15 +456,6 @@
       <description>Learn how to connect Claude to Sigma agents with the Sigma MCP server and the agents API, so governed answers reach every app your team uses.</description>
       <category>AI &amp; Agents</category>
       <enclosure url="https://cdn.sanity.io/images/9i48iita/production/4edbce9d9e94dfacbc5beb262ec123ecc41607ca-2400x1260.png?rect=0,3,2400,1254&amp;w=1200&amp;h=627&amp;fit=crop&amp;auto=format" type="image/png" length="0"/>
-    </item>
-    <item>
-      <title>Sigma Tables are now in public beta</title>
-      <link>https://www.sigmacomputing.com/blog/sigma-tables-public-beta</link>
-      <guid isPermaLink="true">https://www.sigmacomputing.com/blog/sigma-tables-public-beta</guid>
-      <pubDate>Tue, 03 Nov 2026 00:00:00 +0000</pubDate>
-      <description>Build apps on Sigma Tables, editable warehouse tables that workbooks and outside systems share, now with input columns and audit logs.</description>
-      <category>Product Updates</category>
-      <enclosure url="https://cdn.sanity.io/images/9i48iita/production/19ef1ab299a6a4af273c04b7f18036db08adec3c-2676x1500.png?rect=0,51,2676,1398&amp;w=1200&amp;h=627&amp;fit=crop&amp;auto=format" type="image/png" length="0"/>
     </item>
   </channel>
 </rss>

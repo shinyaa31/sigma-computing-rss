@@ -968,6 +968,7 @@
     "https://www.sigmacomputing.com/resources/webinars-and-events/bet-big-on-modern-gaming-analytics",
     "https://www.sigmacomputing.com/resources/webinars-and-events/born-to-build-building-with-claude-code-in-sigma",
     "https://www.sigmacomputing.com/resources/webinars-and-events/born-to-build-part-1-when-your-data-starts-doing-the-work",
+    "https://www.sigmacomputing.com/resources/webinars-and-events/bring-your-claude-dashboards-apps-and-skills-to-life-in-sigma",
     "https://www.sigmacomputing.com/resources/webinars-and-events/build-and-automate-pixel-perfect-reports-in-sigma",
     "https://www.sigmacomputing.com/resources/webinars-and-events/build-anything-with-ai",
     "https://www.sigmacomputing.com/resources/webinars-and-events/build-sigma-apps-with-a-single-prompt-using-chatgpt",
@@ -1155,6 +1156,15 @@
     "https://www.sigmacomputing.com/resources/webinars-and-events/zero-to-60-building-embedded-analytics-applications-powered-by-snowflake-and-sigma-video"
   ],
   "items": {
+    "https://www.sigmacomputing.com/resources/webinars-and-events/bring-your-claude-dashboards-apps-and-skills-to-life-in-sigma": {
+      "url": "https://www.sigmacomputing.com/resources/webinars-and-events/bring-your-claude-dashboards-apps-and-skills-to-life-in-sigma",
+      "title": "Join the livestream to bring Claude Dashboards, Apps & Skills into Sigma",
+      "description": "Learn how to turn Claude artifacts like dashboards, apps, and skills into Sigma apps powered by live, governed warehouse data.",
+      "image": "https://cdn.sanity.io/images/9i48iita/production/07cb7cb1ce9e283dc396a69003ce7020898a67ad-1200x628.png?rect=0,1,1200,627&w=1200&h=627&fit=crop&auto=format",
+      "category": "Webinars & Events",
+      "first_seen": "2026-12-22T22:54:00.374858+00:00",
+      "pub_date": "2026-12-22T20:24:02+00:00"
+    },
     "https://www.sigmacomputing.com/blog/ai-provider-policies-budgets": {
       "url": "https://www.sigmacomputing.com/blog/ai-provider-policies-budgets",
       "title": "Govern AI and manage costs: Set AI policies and budgets across every team",
@@ -1595,15 +1605,6 @@
       "category": "AI & Agents",
       "first_seen": "2026-11-04T21:12:18.795580+00:00",
       "pub_date": "2026-11-04T00:00:00+00:00"
-    },
-    "https://www.sigmacomputing.com/blog/sigma-tables-public-beta": {
-      "url": "https://www.sigmacomputing.com/blog/sigma-tables-public-beta",
-      "title": "Sigma Tables are now in public beta",
-      "description": "Build apps on Sigma Tables, editable warehouse tables that workbooks and outside systems share, now with input columns and audit logs.",
-      "image": "https://cdn.sanity.io/images/9i48iita/production/19ef1ab299a6a4af273c04b7f18036db08adec3c-2676x1500.png?rect=0,51,2676,1398&w=1200&h=627&fit=crop&auto=format",
-      "category": "Product Updates",
-      "first_seen": "2026-11-03T16:56:29.508709+00:00",
-      "pub_date": "2026-11-03T00:00:00+00:00"
     }
   }
 }
