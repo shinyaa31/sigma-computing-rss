@@ -73,6 +73,7 @@
     "https://www.sigmacomputing.com/blog/ai-for-business-intelligence",
     "https://www.sigmacomputing.com/blog/ai-for-data-analysis",
     "https://www.sigmacomputing.com/blog/ai-for-data-blending",
+    "https://www.sigmacomputing.com/blog/ai-for-revenue-cycle-management",
     "https://www.sigmacomputing.com/blog/ai-in-excel-vs-bi",
     "https://www.sigmacomputing.com/blog/ai-kpi-monitoring",
     "https://www.sigmacomputing.com/blog/ai-labs-summer-2026-interns",
@@ -86,6 +87,7 @@
     "https://www.sigmacomputing.com/blog/ai-replacing-saas",
     "https://www.sigmacomputing.com/blog/ai-spreadsheets",
     "https://www.sigmacomputing.com/blog/ai-strategy-data-strategy",
+    "https://www.sigmacomputing.com/blog/ai-summarize-data-business-reports",
     "https://www.sigmacomputing.com/blog/ai-supply-chain-analytics-working",
     "https://www.sigmacomputing.com/blog/ai-unstructured-data",
     "https://www.sigmacomputing.com/blog/alpha-query-and-partial-evaluation-explained",
@@ -183,6 +185,7 @@
     "https://www.sigmacomputing.com/blog/choose-bi-tool",
     "https://www.sigmacomputing.com/blog/choosing-best-business-intelligence-tools",
     "https://www.sigmacomputing.com/blog/churn-prediction-ml-engine",
+    "https://www.sigmacomputing.com/blog/churn-risk-meaning",
     "https://www.sigmacomputing.com/blog/citizen-developer",
     "https://www.sigmacomputing.com/blog/classification-models",
     "https://www.sigmacomputing.com/blog/claude-dashboards",
@@ -214,6 +217,7 @@
     "https://www.sigmacomputing.com/blog/dashboard-migration-accuracy",
     "https://www.sigmacomputing.com/blog/dashboard-performance-optimization",
     "https://www.sigmacomputing.com/blog/data-accessibility-how-to-unlock-real-value-in-your-data",
+    "https://www.sigmacomputing.com/blog/data-agents",
     "https://www.sigmacomputing.com/blog/data-aggregation-grouping-analytics",
     "https://www.sigmacomputing.com/blog/data-ai-summit-2025-sigma-and-databricks",
     "https://www.sigmacomputing.com/blog/data-analysis-less-more",
@@ -231,6 +235,7 @@
     "https://www.sigmacomputing.com/blog/data-apps-2025-product-launch",
     "https://www.sigmacomputing.com/blog/data-apps-automated-workflows",
     "https://www.sigmacomputing.com/blog/data-apps-retail",
+    "https://www.sigmacomputing.com/blog/data-apps-vs-dashboards",
     "https://www.sigmacomputing.com/blog/data-backlog",
     "https://www.sigmacomputing.com/blog/data-blending",
     "https://www.sigmacomputing.com/blog/data-catalog",
@@ -530,6 +535,7 @@
     "https://www.sigmacomputing.com/blog/motherduck-connection-public-beta",
     "https://www.sigmacomputing.com/blog/multi-agent-orchestration",
     "https://www.sigmacomputing.com/blog/natural-language-processing-nlp",
+    "https://www.sigmacomputing.com/blog/natural-language-query",
     "https://www.sigmacomputing.com/blog/navigating-key-data-and-ai-trends-at-databricks-data-and-ai-summit-2024",
     "https://www.sigmacomputing.com/blog/new-in-sigma-august-2026",
     "https://www.sigmacomputing.com/blog/new-in-sigma-july-2026",
@@ -607,6 +613,7 @@
     "https://www.sigmacomputing.com/blog/scrum-analytics-teams",
     "https://www.sigmacomputing.com/blog/secret-manager-integration",
     "https://www.sigmacomputing.com/blog/securing-and-streamlining-sigma-access-to-databricks-with-oauth",
+    "https://www.sigmacomputing.com/blog/security-risk-of-ai-in-bi",
     "https://www.sigmacomputing.com/blog/self-service-analytics",
     "https://www.sigmacomputing.com/blog/self-service-analytics-revolution",
     "https://www.sigmacomputing.com/blog/self-service-business-intelligence",
@@ -1156,6 +1163,69 @@
     "https://www.sigmacomputing.com/resources/webinars-and-events/zero-to-60-building-embedded-analytics-applications-powered-by-snowflake-and-sigma-video"
   ],
   "items": {
+    "https://www.sigmacomputing.com/blog/ai-summarize-data-business-reports": {
+      "url": "https://www.sigmacomputing.com/blog/ai-summarize-data-business-reports",
+      "title": "How AI summarizes data for business reports you can trust",
+      "description": "Let AI draft executive summaries and board commentary while governed data supplies the numbers and a named reviewer signs off before anything ships.",
+      "image": "https://cdn.sanity.io/images/9i48iita/production/73da129d659946408d0a7b5094c7c36cca2efe03-2400x1260.webp?rect=0,3,2400,1254&w=1200&h=627&fit=crop&auto=format",
+      "category": "Fundamentals",
+      "first_seen": "2026-12-26T21:37:20.448177+00:00",
+      "pub_date": "2026-12-26T00:00:00+00:00"
+    },
+    "https://www.sigmacomputing.com/blog/data-apps-vs-dashboards": {
+      "url": "https://www.sigmacomputing.com/blog/data-apps-vs-dashboards",
+      "title": "Data apps vs dashboards: Differences and when to switch",
+      "description": "Dashboards and reports are for reading data. Data apps let teams enter, approve, and act on it. See when each fits and how to add an app in Sigma.",
+      "image": "https://cdn.sanity.io/images/9i48iita/production/77c6e3deb0c71e2673140e5290be489d77beb7ed-2400x1260.webp?rect=0,3,2400,1254&w=1200&h=627&fit=crop&auto=format",
+      "category": "Fundamentals",
+      "first_seen": "2026-12-26T21:37:21.634752+00:00",
+      "pub_date": "2026-12-26T00:00:00+00:00"
+    },
+    "https://www.sigmacomputing.com/blog/natural-language-query": {
+      "url": "https://www.sigmacomputing.com/blog/natural-language-query",
+      "title": "Natural language query: How to trust plain-English answers",
+      "description": "A natural language query turns a plain-English question into SQL. See how to check its sources, filters, and permissions before you trust the answer.",
+      "image": "https://cdn.sanity.io/images/9i48iita/production/2b4b7b3f9689bd5910d6eaa9b52ed4b4ec3d877e-2400x1260.webp?rect=0,3,2400,1254&w=1200&h=627&fit=crop&auto=format",
+      "category": "Fundamentals",
+      "first_seen": "2026-12-26T21:37:22.811465+00:00",
+      "pub_date": "2026-12-26T00:00:00+00:00"
+    },
+    "https://www.sigmacomputing.com/blog/ai-for-revenue-cycle-management": {
+      "url": "https://www.sigmacomputing.com/blog/ai-for-revenue-cycle-management",
+      "title": "AI for revenue cycle management: Denials and underpayments",
+      "description": "AI for revenue cycle management flags denial risk and underpayments and drafts work queues. See how to keep billers in control on live claims data.",
+      "image": "https://cdn.sanity.io/images/9i48iita/production/e6d1e7c042a342f42793dcd51005e277e9d5bf72-2400x1260.webp?rect=0,3,2400,1254&w=1200&h=627&fit=crop&auto=format",
+      "category": "Fundamentals",
+      "first_seen": "2026-12-26T21:37:23.947340+00:00",
+      "pub_date": "2026-12-26T00:00:00+00:00"
+    },
+    "https://www.sigmacomputing.com/blog/churn-risk-meaning": {
+      "url": "https://www.sigmacomputing.com/blog/churn-risk-meaning",
+      "title": "Churn risk meaning: AI agents that flag at-risk accounts",
+      "description": "Churn risk is one account's odds of not renewing. See how an AI agent watches usage, support, and billing signals and alerts the owner before renewal.",
+      "image": "https://cdn.sanity.io/images/9i48iita/production/a59c6a59ae86b8d883f827d1c2659066865e278c-2400x1260.webp?rect=0,3,2400,1254&w=1200&h=627&fit=crop&auto=format",
+      "category": "Fundamentals",
+      "first_seen": "2026-12-26T21:37:25.114427+00:00",
+      "pub_date": "2026-12-26T00:00:00+00:00"
+    },
+    "https://www.sigmacomputing.com/blog/data-agents": {
+      "url": "https://www.sigmacomputing.com/blog/data-agents",
+      "title": "Data agents: How they answer and act on governed data",
+      "description": "Data agents query governed business data and act on the answer. See how they turn a question into a query and what makes them trustworthy.",
+      "image": "https://cdn.sanity.io/images/9i48iita/production/134aa257c9441ed72db24b0fbe7374c9d5790a95-2400x1260.webp?rect=0,3,2400,1254&w=1200&h=627&fit=crop&auto=format",
+      "category": "Fundamentals",
+      "first_seen": "2026-12-26T21:37:26.264346+00:00",
+      "pub_date": "2026-12-26T00:00:00+00:00"
+    },
+    "https://www.sigmacomputing.com/blog/security-risk-of-ai-in-bi": {
+      "url": "https://www.sigmacomputing.com/blog/security-risk-of-ai-in-bi",
+      "title": "Security risks of AI in BI: 5 risks and their controls",
+      "description": "See the 5 security risks of AI in BI, from data leakage to over-permissioned agents, and the warehouse control that reduces each one.",
+      "image": "https://cdn.sanity.io/images/9i48iita/production/e0c71eab0477e68d1c544e1aa5c1d0332a66a111-2400x1260.webp?rect=0,3,2400,1254&w=1200&h=627&fit=crop&auto=format",
+      "category": "Fundamentals",
+      "first_seen": "2026-12-26T21:37:27.433689+00:00",
+      "pub_date": "2026-12-26T00:00:00+00:00"
+    },
     "https://www.sigmacomputing.com/resources/webinars-and-events/bring-your-claude-dashboards-apps-and-skills-to-life-in-sigma": {
       "url": "https://www.sigmacomputing.com/resources/webinars-and-events/bring-your-claude-dashboards-apps-and-skills-to-life-in-sigma",
       "title": "Join the livestream to bring Claude Dashboards, Apps & Skills into Sigma",
@@ -1542,69 +1612,6 @@
       "category": "Fundamentals",
       "first_seen": "2026-11-10T01:24:39.841745+00:00",
       "pub_date": "2026-11-09T00:00:00+00:00"
-    },
-    "https://www.sigmacomputing.com/blog/inventory-management-dashboard": {
-      "url": "https://www.sigmacomputing.com/blog/inventory-management-dashboard",
-      "title": "Inventory management dashboard: Examples and best practices",
-      "description": "See 6 inventory management dashboard examples, the metrics behind each, and how to turn low-stock alerts into reorders on live warehouse data.",
-      "image": "https://cdn.sanity.io/images/9i48iita/production/211e7854f5f2656261f7d607c2006960471eb812-2400x1300.png?rect=0,23,2400,1254&w=1200&h=627&fit=crop&auto=format",
-      "category": "Fundamentals",
-      "first_seen": "2026-11-10T19:34:02.331843+00:00",
-      "pub_date": "2026-11-09T00:00:00+00:00"
-    },
-    "https://www.sigmacomputing.com/blog/ai-agents-for-hr-people-operations": {
-      "url": "https://www.sigmacomputing.com/blog/ai-agents-for-hr-people-operations",
-      "title": "AI agents for HR & people operations: Where they fit",
-      "description": "AI agents for HR carry hiring requests, comp cycles, and attrition reviews across systems. See the top use cases and the controls they need.",
-      "image": "https://cdn.sanity.io/images/9i48iita/production/b2fe7cb4dc2ba83a312250a7b00ca6fe94c1f872-2400x1300.png?rect=0,23,2400,1254&w=1200&h=627&fit=crop&auto=format",
-      "category": "Fundamentals",
-      "first_seen": "2026-11-10T19:34:03.717688+00:00",
-      "pub_date": "2026-11-09T00:00:00+00:00"
-    },
-    "https://www.sigmacomputing.com/blog/self-service-analytics": {
-      "url": "https://www.sigmacomputing.com/blog/self-service-analytics",
-      "title": "What is self-service analytics? How it works",
-      "description": "Self-service analytics lets business teams query live warehouse data without waiting on IT. Learn how it works, key benefits, and what makes it succeed.",
-      "image": "https://cdn.sanity.io/images/9i48iita/production/94d13c2045868fd4a51db403be8ab85967c0c78e-2400x1300.png?rect=0,23,2400,1254&w=1200&h=627&fit=crop&auto=format",
-      "category": "Fundamentals",
-      "first_seen": "2026-11-11T01:10:00.547038+00:00",
-      "pub_date": "2026-11-09T00:00:00+00:00"
-    },
-    "https://www.sigmacomputing.com/blog/ai-for-business-intelligence": {
-      "url": "https://www.sigmacomputing.com/blog/ai-for-business-intelligence",
-      "title": "AI for business intelligence: Benefits & best practices",
-      "description": "AI for business intelligence helps teams query, explain, forecast, and act on live governed data. See benefits, rollout steps, and Sigma's role.",
-      "image": "https://cdn.sanity.io/images/9i48iita/production/46e583a9dba7e6a9a61bb765a76d5e01890396e7-2400x1300.png?rect=0,23,2400,1254&w=1200&h=627&fit=crop&auto=format",
-      "category": "Fundamentals",
-      "first_seen": "2026-11-06T22:56:40.550089+00:00",
-      "pub_date": "2026-11-06T00:00:00+00:00"
-    },
-    "https://www.sigmacomputing.com/blog/management-reporting-software": {
-      "url": "https://www.sigmacomputing.com/blog/management-reporting-software",
-      "title": "Management reporting software: Live data beats extracts",
-      "description": "Learn how management reporting software delivers trusted board decks, KPI summaries, and variance workbooks by running on live warehouse data instead of stale extracts.",
-      "image": "https://cdn.sanity.io/images/9i48iita/production/f0ec88e306ed0d6e5d858037c963de963652ea2c-2400x1300.png?rect=0,23,2400,1254&w=1200&h=627&fit=crop&auto=format",
-      "category": "Fundamentals",
-      "first_seen": "2026-11-06T22:56:41.720718+00:00",
-      "pub_date": "2026-11-06T00:00:00+00:00"
-    },
-    "https://www.sigmacomputing.com/blog/motherduck-connection-public-beta": {
-      "url": "https://www.sigmacomputing.com/blog/motherduck-connection-public-beta",
-      "title": "The MotherDuck connection for Sigma is now available in public beta",
-      "description": "Connect Sigma to MotherDuck in minutes, then explore live DuckDB data with spreadsheet-style analysis, governed data models, and AI.",
-      "image": "https://cdn.sanity.io/images/9i48iita/production/01a54853cc7536727860022b07cd15d31b70851a-2400x1260.png?rect=0,3,2400,1254&w=1200&h=627&fit=crop&auto=format",
-      "category": "Analytics & Reporting",
-      "first_seen": "2026-11-05T06:12:53.216582+00:00",
-      "pub_date": "2026-11-05T00:00:00+00:00"
-    },
-    "https://www.sigmacomputing.com/blog/headless-sigma-agents-claude": {
-      "url": "https://www.sigmacomputing.com/blog/headless-sigma-agents-claude",
-      "title": "Headless Sigma agents: bring governed answers into Claude and your own apps",
-      "description": "Learn how to connect Claude to Sigma agents with the Sigma MCP server and the agents API, so governed answers reach every app your team uses.",
-      "image": "https://cdn.sanity.io/images/9i48iita/production/4edbce9d9e94dfacbc5beb262ec123ecc41607ca-2400x1260.png?rect=0,3,2400,1254&w=1200&h=627&fit=crop&auto=format",
-      "category": "AI & Agents",
-      "first_seen": "2026-11-04T21:12:18.795580+00:00",
-      "pub_date": "2026-11-04T00:00:00+00:00"
     }
   }
 }
