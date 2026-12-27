@@ -5,7 +5,7 @@
     <link>https://www.sigmacomputing.com/blog</link>
     <description>sitemap.xmlから生成した非公式RSSフィードです。</description>
     <language>en</language>
-    <lastBuildDate>Sat, 26 Dec 2026 21:37:27 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 05:17:38 +0000</lastBuildDate>
     <atom:link href="https://shinyaa31.github.io/sigma-computing-rss/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
       <title>How AI summarizes data for business reports you can trust</title>
@@ -69,6 +69,24 @@
       <description>See the 5 security risks of AI in BI, from data leakage to over-permissioned agents, and the warehouse control that reduces each one.</description>
       <category>Fundamentals</category>
       <enclosure url="https://cdn.sanity.io/images/9i48iita/production/e0c71eab0477e68d1c544e1aa5c1d0332a66a111-2400x1260.webp?rect=0,3,2400,1254&amp;w=1200&amp;h=627&amp;fit=crop&amp;auto=format" type="image/png" length="0"/>
+    </item>
+    <item>
+      <title>AI invoice anomaly detection: How agents flag bad invoices</title>
+      <link>https://www.sigmacomputing.com/blog/ai-invoice-anomaly-detection</link>
+      <guid isPermaLink="true">https://www.sigmacomputing.com/blog/ai-invoice-anomaly-detection</guid>
+      <pubDate>Sat, 26 Dec 2026 00:00:00 +0000</pubDate>
+      <description>AI invoice anomaly detection flags duplicate invoices, bank detail changes, and inflated amounts, then routes each flag to a reviewer before payment.</description>
+      <category>Fundamentals</category>
+      <enclosure url="https://cdn.sanity.io/images/9i48iita/production/050004939a14aa1efccd11ce72f4842f888719d3-2400x1260.webp?rect=0,3,2400,1254&amp;w=1200&amp;h=627&amp;fit=crop&amp;auto=format" type="image/png" length="0"/>
+    </item>
+    <item>
+      <title>AI SQL functions: Run AI on warehouse rows without SQL</title>
+      <link>https://www.sigmacomputing.com/blog/ai-sql-functions</link>
+      <guid isPermaLink="true">https://www.sigmacomputing.com/blog/ai-sql-functions</guid>
+      <pubDate>Sat, 26 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Learn when AI SQL functions pay off, how Sigma's AI columns and AI query run them without SQL, and how to keep model costs predictable.</description>
+      <category>Fundamentals</category>
+      <enclosure url="https://cdn.sanity.io/images/9i48iita/production/7eac3a27ae17d068eb710e9adbd07ba2bbe52a8f-2400x1260.webp?rect=0,3,2400,1254&amp;w=1200&amp;h=627&amp;fit=crop&amp;auto=format" type="image/png" length="0"/>
     </item>
     <item>
       <title>Join the livestream to bring Claude Dashboards, Apps &amp; Skills into Sigma</title>
@@ -438,24 +456,6 @@
       <description>See how anyone can build apps, reports, and agents with any AI, while IT governs access, review, and cost.</description>
       <category>Webinars &amp; Events</category>
       <enclosure url="https://cdn.sanity.io/images/9i48iita/production/49ba8508ecc61550be5dd8f8224fad11d7ca8bfa-2400x1256.png?rect=0,1,2400,1254&amp;w=1200&amp;h=627&amp;fit=crop&amp;auto=format" type="image/png" length="0"/>
-    </item>
-    <item>
-      <title>AI agents for people analytics software</title>
-      <link>https://www.sigmacomputing.com/blog/ai-agents-for-people-analytics-software</link>
-      <guid isPermaLink="true">https://www.sigmacomputing.com/blog/ai-agents-for-people-analytics-software</guid>
-      <pubDate>Mon, 09 Nov 2026 00:00:00 +0000</pubDate>
-      <description>AI agents built into people analytics software close the distance between flight-risk scores and action on governed warehouse data, with auditable writeback.</description>
-      <category>Fundamentals</category>
-      <enclosure url="https://cdn.sanity.io/images/9i48iita/production/e7af1221612c761a8def7d67c4088f79fab14da3-2400x1300.png?rect=0,23,2400,1254&amp;w=1200&amp;h=627&amp;fit=crop&amp;auto=format" type="image/png" length="0"/>
-    </item>
-    <item>
-      <title>Demand forecasting: methods, models, and modern approaches</title>
-      <link>https://www.sigmacomputing.com/blog/demand-forecasting</link>
-      <guid isPermaLink="true">https://www.sigmacomputing.com/blog/demand-forecasting</guid>
-      <pubDate>Mon, 09 Nov 2026 00:00:00 +0000</pubDate>
-      <description>Compare demand forecasting methods, from statistical models to machine learning, and see how governed warehouse data keeps forecasts accurate.</description>
-      <category>Fundamentals</category>
-      <enclosure url="https://cdn.sanity.io/images/9i48iita/production/85ab2996f2682127e270931c62646d766b0a3541-2400x1300.png?rect=0,23,2400,1254&amp;w=1200&amp;h=627&amp;fit=crop&amp;auto=format" type="image/png" length="0"/>
     </item>
   </channel>
 </rss>

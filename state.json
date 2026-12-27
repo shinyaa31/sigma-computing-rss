@@ -75,6 +75,7 @@
     "https://www.sigmacomputing.com/blog/ai-for-data-blending",
     "https://www.sigmacomputing.com/blog/ai-for-revenue-cycle-management",
     "https://www.sigmacomputing.com/blog/ai-in-excel-vs-bi",
+    "https://www.sigmacomputing.com/blog/ai-invoice-anomaly-detection",
     "https://www.sigmacomputing.com/blog/ai-kpi-monitoring",
     "https://www.sigmacomputing.com/blog/ai-labs-summer-2026-interns",
     "https://www.sigmacomputing.com/blog/ai-layers",
@@ -86,6 +87,7 @@
     "https://www.sigmacomputing.com/blog/ai-provider-policies-budgets",
     "https://www.sigmacomputing.com/blog/ai-replacing-saas",
     "https://www.sigmacomputing.com/blog/ai-spreadsheets",
+    "https://www.sigmacomputing.com/blog/ai-sql-functions",
     "https://www.sigmacomputing.com/blog/ai-strategy-data-strategy",
     "https://www.sigmacomputing.com/blog/ai-summarize-data-business-reports",
     "https://www.sigmacomputing.com/blog/ai-supply-chain-analytics-working",
@@ -1226,6 +1228,24 @@
       "first_seen": "2026-12-26T21:37:27.433689+00:00",
       "pub_date": "2026-12-26T00:00:00+00:00"
     },
+    "https://www.sigmacomputing.com/blog/ai-invoice-anomaly-detection": {
+      "url": "https://www.sigmacomputing.com/blog/ai-invoice-anomaly-detection",
+      "title": "AI invoice anomaly detection: How agents flag bad invoices",
+      "description": "AI invoice anomaly detection flags duplicate invoices, bank detail changes, and inflated amounts, then routes each flag to a reviewer before payment.",
+      "image": "https://cdn.sanity.io/images/9i48iita/production/050004939a14aa1efccd11ce72f4842f888719d3-2400x1260.webp?rect=0,3,2400,1254&w=1200&h=627&fit=crop&auto=format",
+      "category": "Fundamentals",
+      "first_seen": "2026-12-27T05:17:37.474775+00:00",
+      "pub_date": "2026-12-26T00:00:00+00:00"
+    },
+    "https://www.sigmacomputing.com/blog/ai-sql-functions": {
+      "url": "https://www.sigmacomputing.com/blog/ai-sql-functions",
+      "title": "AI SQL functions: Run AI on warehouse rows without SQL",
+      "description": "Learn when AI SQL functions pay off, how Sigma's AI columns and AI query run them without SQL, and how to keep model costs predictable.",
+      "image": "https://cdn.sanity.io/images/9i48iita/production/7eac3a27ae17d068eb710e9adbd07ba2bbe52a8f-2400x1260.webp?rect=0,3,2400,1254&w=1200&h=627&fit=crop&auto=format",
+      "category": "Fundamentals",
+      "first_seen": "2026-12-27T05:17:38.746478+00:00",
+      "pub_date": "2026-12-26T00:00:00+00:00"
+    },
     "https://www.sigmacomputing.com/resources/webinars-and-events/bring-your-claude-dashboards-apps-and-skills-to-life-in-sigma": {
       "url": "https://www.sigmacomputing.com/resources/webinars-and-events/bring-your-claude-dashboards-apps-and-skills-to-life-in-sigma",
       "title": "Join the livestream to bring Claude Dashboards, Apps & Skills into Sigma",
@@ -1594,24 +1614,6 @@
       "category": "Webinars & Events",
       "first_seen": "2026-11-10T01:24:37.241685+00:00",
       "pub_date": "2026-11-09T19:56:42+00:00"
-    },
-    "https://www.sigmacomputing.com/blog/ai-agents-for-people-analytics-software": {
-      "url": "https://www.sigmacomputing.com/blog/ai-agents-for-people-analytics-software",
-      "title": "AI agents for people analytics software",
-      "description": "AI agents built into people analytics software close the distance between flight-risk scores and action on governed warehouse data, with auditable writeback.",
-      "image": "https://cdn.sanity.io/images/9i48iita/production/e7af1221612c761a8def7d67c4088f79fab14da3-2400x1300.png?rect=0,23,2400,1254&w=1200&h=627&fit=crop&auto=format",
-      "category": "Fundamentals",
-      "first_seen": "2026-11-10T01:24:38.460258+00:00",
-      "pub_date": "2026-11-09T00:00:00+00:00"
-    },
-    "https://www.sigmacomputing.com/blog/demand-forecasting": {
-      "url": "https://www.sigmacomputing.com/blog/demand-forecasting",
-      "title": "Demand forecasting: methods, models, and modern approaches",
-      "description": "Compare demand forecasting methods, from statistical models to machine learning, and see how governed warehouse data keeps forecasts accurate.",
-      "image": "https://cdn.sanity.io/images/9i48iita/production/85ab2996f2682127e270931c62646d766b0a3541-2400x1300.png?rect=0,23,2400,1254&w=1200&h=627&fit=crop&auto=format",
-      "category": "Fundamentals",
-      "first_seen": "2026-11-10T01:24:39.841745+00:00",
-      "pub_date": "2026-11-09T00:00:00+00:00"
     }
   }
 }
