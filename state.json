@@ -1063,7 +1063,10 @@
     "https://www.sigmacomputing.com/resources/webinars-and-events/integrating-sigma-with-databricks-for-secure-self-service-insights",
     "https://www.sigmacomputing.com/resources/webinars-and-events/intro-to-sigma",
     "https://www.sigmacomputing.com/resources/webinars-and-events/leading-with-data",
+    "https://www.sigmacomputing.com/resources/webinars-and-events/level-up-live-or-intro-to-agent-building",
+    "https://www.sigmacomputing.com/resources/webinars-and-events/level-up-live-or-intro-to-pixel-perfect-reporting",
     "https://www.sigmacomputing.com/resources/webinars-and-events/level-up-live-or-intro-to-sigma",
+    "https://www.sigmacomputing.com/resources/webinars-and-events/level-up-live-or-intro-to-workflow-building",
     "https://www.sigmacomputing.com/resources/webinars-and-events/looking-to-chartio-a-new-path-video",
     "https://www.sigmacomputing.com/resources/webinars-and-events/make-analytics-part-of-your-company-dna",
     "https://www.sigmacomputing.com/resources/webinars-and-events/managing-market-volatility-with-cloud-data-analytics",
@@ -1165,6 +1168,33 @@
     "https://www.sigmacomputing.com/resources/webinars-and-events/zero-to-60-building-embedded-analytics-applications-powered-by-snowflake-and-sigma-video"
   ],
   "items": {
+    "https://www.sigmacomputing.com/resources/webinars-and-events/level-up-live-or-intro-to-pixel-perfect-reporting": {
+      "url": "https://www.sigmacomputing.com/resources/webinars-and-events/level-up-live-or-intro-to-pixel-perfect-reporting",
+      "title": "Level-Up, LIVE! | Intro to Pixel Perfect Reporting",
+      "description": "Level up your Sigma skills. Watch a polished, pixel perfect report get built live from live data.",
+      "image": "https://cdn.sanity.io/images/9i48iita/production/7383acdfdac311b321c4e7bf9090e849795a195c-1200x628.png?rect=0,1,1200,627&w=1200&h=627&fit=crop&auto=format",
+      "category": "Webinars & Events",
+      "first_seen": "2026-12-28T22:15:20.563519+00:00",
+      "pub_date": "2026-12-28T19:35:51+00:00"
+    },
+    "https://www.sigmacomputing.com/resources/webinars-and-events/level-up-live-or-intro-to-agent-building": {
+      "url": "https://www.sigmacomputing.com/resources/webinars-and-events/level-up-live-or-intro-to-agent-building",
+      "title": "Level-Up, LIVE! | Intro to Agent Building",
+      "description": "Level up your Sigma skills. Watch a first agent get built live, from its job and objective to testing.",
+      "image": "https://cdn.sanity.io/images/9i48iita/production/0d4f61f02a9f62a17c9f8231bb090489ff45b0e2-1200x628.png?rect=0,1,1200,627&w=1200&h=627&fit=crop&auto=format",
+      "category": "Webinars & Events",
+      "first_seen": "2026-12-28T22:15:19.294388+00:00",
+      "pub_date": "2026-12-28T19:27:12+00:00"
+    },
+    "https://www.sigmacomputing.com/resources/webinars-and-events/level-up-live-or-intro-to-workflow-building": {
+      "url": "https://www.sigmacomputing.com/resources/webinars-and-events/level-up-live-or-intro-to-workflow-building",
+      "title": "Level-Up, LIVE! | Intro to Workflow Building",
+      "description": "Level up your Sigma skills. Watch a first workflow get built live and see how to automate repeatable work.",
+      "image": "https://cdn.sanity.io/images/9i48iita/production/6fbc0b98307f431dd5d7e4cd460b6f915f0d6448-1200x628.png?rect=0,1,1200,627&w=1200&h=627&fit=crop&auto=format",
+      "category": "Webinars & Events",
+      "first_seen": "2026-12-28T22:15:21.843270+00:00",
+      "pub_date": "2026-12-28T19:16:52+00:00"
+    },
     "https://www.sigmacomputing.com/blog/ai-summarize-data-business-reports": {
       "url": "https://www.sigmacomputing.com/blog/ai-summarize-data-business-reports",
       "title": "How AI summarizes data for business reports you can trust",
@@ -1587,33 +1617,6 @@
       "category": "Product Updates",
       "first_seen": "2026-11-12T02:10:34.159652+00:00",
       "pub_date": "2026-11-11T00:00:00+00:00"
-    },
-    "https://www.sigmacomputing.com/blog/workbooks-reports-as-code-ga": {
-      "url": "https://www.sigmacomputing.com/blog/workbooks-reports-as-code-ga",
-      "title": "Workbooks and Reports as Code are now GA: Build Sigma assets from any agent",
-      "description": "Learn how teams use AI agents to migrate and generate dashboards, build AI apps, burst pixel-perfect reports, and fix schema breaks from code, all governed in Sigma.",
-      "image": "https://cdn.sanity.io/images/9i48iita/production/139203c6384ced7a0f9e12b78a86bc1b1b3225b7-3600x1890.avif?rect=0,5,3600,1881&w=1200&h=627&fit=crop&auto=format",
-      "category": "AI & Agents",
-      "first_seen": "2026-11-10T10:56:01.005721+00:00",
-      "pub_date": "2026-11-10T00:00:00+00:00"
-    },
-    "https://www.sigmacomputing.com/blog/track-openrouter-spend": {
-      "url": "https://www.sigmacomputing.com/blog/track-openrouter-spend",
-      "title": "How we keep track of OpenRouter costs in Slack with a Sigma report built in dbt",
-      "description": "Build a daily OpenRouter spend report in Sigma, defined in a dbt model, reviewed in a pull request, and sent to Slack every morning.",
-      "image": "https://cdn.sanity.io/images/9i48iita/production/2632f3c6ba0cf687d2ad38bd30c19c0fbd9cd154-2400x1260.png?rect=0,3,2400,1254&w=1200&h=627&fit=crop&auto=format",
-      "category": "AI & Agents",
-      "first_seen": "2026-11-11T01:10:01.935619+00:00",
-      "pub_date": "2026-11-10T00:00:00+00:00"
-    },
-    "https://www.sigmacomputing.com/resources/webinars-and-events/build-anything-with-ai": {
-      "url": "https://www.sigmacomputing.com/resources/webinars-and-events/build-anything-with-ai",
-      "title": "Build Anything with AI",
-      "description": "See how anyone can build apps, reports, and agents with any AI, while IT governs access, review, and cost.",
-      "image": "https://cdn.sanity.io/images/9i48iita/production/49ba8508ecc61550be5dd8f8224fad11d7ca8bfa-2400x1256.png?rect=0,1,2400,1254&w=1200&h=627&fit=crop&auto=format",
-      "category": "Webinars & Events",
-      "first_seen": "2026-11-10T01:24:37.241685+00:00",
-      "pub_date": "2026-11-09T19:56:42+00:00"
     }
   }
 }
