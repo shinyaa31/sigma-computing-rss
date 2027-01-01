@@ -69,6 +69,7 @@
     "https://www.sigmacomputing.com/blog/ai-cost-monitoring-templates",
     "https://www.sigmacomputing.com/blog/ai-dashboard-generator",
     "https://www.sigmacomputing.com/blog/ai-data-analytics-governance",
+    "https://www.sigmacomputing.com/blog/ai-driven-decision-making",
     "https://www.sigmacomputing.com/blog/ai-for-business-analysts",
     "https://www.sigmacomputing.com/blog/ai-for-business-intelligence",
     "https://www.sigmacomputing.com/blog/ai-for-data-analysis",
@@ -84,8 +85,10 @@
     "https://www.sigmacomputing.com/blog/ai-powered-analytics",
     "https://www.sigmacomputing.com/blog/ai-powered-embedded-analytics",
     "https://www.sigmacomputing.com/blog/ai-powered-supply-chain-analytics",
+    "https://www.sigmacomputing.com/blog/ai-pricing",
     "https://www.sigmacomputing.com/blog/ai-provider-policies-budgets",
     "https://www.sigmacomputing.com/blog/ai-replacing-saas",
+    "https://www.sigmacomputing.com/blog/ai-sales-forecast",
     "https://www.sigmacomputing.com/blog/ai-spreadsheets",
     "https://www.sigmacomputing.com/blog/ai-sql-functions",
     "https://www.sigmacomputing.com/blog/ai-strategy-data-strategy",
@@ -184,6 +187,7 @@
     "https://www.sigmacomputing.com/blog/certified-innovative",
     "https://www.sigmacomputing.com/blog/challenges-ad-hoc-reporting",
     "https://www.sigmacomputing.com/blog/challenges-and-opportunities-in-interactive-cloud-data-analytics-2",
+    "https://www.sigmacomputing.com/blog/chatgpt-data-analysis",
     "https://www.sigmacomputing.com/blog/choose-bi-tool",
     "https://www.sigmacomputing.com/blog/choosing-best-business-intelligence-tools",
     "https://www.sigmacomputing.com/blog/churn-prediction-ml-engine",
@@ -821,6 +825,7 @@
     "https://www.sigmacomputing.com/blog/white-label-analytics",
     "https://www.sigmacomputing.com/blog/white-label-analytics-client-satisfaction",
     "https://www.sigmacomputing.com/blog/white-label-embedded-analytics",
+    "https://www.sigmacomputing.com/blog/white-label-reports",
     "https://www.sigmacomputing.com/blog/why-a-business-intelligence-framework-is-vital-for-data-driven-decision-making",
     "https://www.sigmacomputing.com/blog/why-a-tableau-visionary-joined-sigma",
     "https://www.sigmacomputing.com/blog/why-collaborative-analytics-are-essential-for-data-democratization",
@@ -1168,6 +1173,51 @@
     "https://www.sigmacomputing.com/resources/webinars-and-events/zero-to-60-building-embedded-analytics-applications-powered-by-snowflake-and-sigma-video"
   ],
   "items": {
+    "https://www.sigmacomputing.com/blog/ai-sales-forecast": {
+      "url": "https://www.sigmacomputing.com/blog/ai-sales-forecast",
+      "title": "AI sales forecast: How agents flag at-risk deals",
+      "description": "An AI sales forecast scores every open deal. See how an agent flags at-risk deals before the call and drafts notes a manager confirms.",
+      "image": "https://cdn.sanity.io/images/9i48iita/production/95f9fa0ec12420038e6f167d2f67b0d023542ea1-2400x1260.webp?rect=0,3,2400,1254&w=1200&h=627&fit=crop&auto=format",
+      "category": "Fundamentals",
+      "first_seen": "2027-01-01T06:18:25.192733+00:00",
+      "pub_date": "2026-12-31T00:00:00+00:00"
+    },
+    "https://www.sigmacomputing.com/blog/ai-pricing": {
+      "url": "https://www.sigmacomputing.com/blog/ai-pricing",
+      "title": "AI pricing: How AI agents flag discount leakage",
+      "description": "See how AI pricing agents watch realized price and margin, flag discount leakage, and draft changes a person approves before any price moves.",
+      "image": "https://cdn.sanity.io/images/9i48iita/production/54c3baf8e346fd18bfc92267cab3395f3f6e1a19-2400x1260.webp?rect=0,3,2400,1254&w=1200&h=627&fit=crop&auto=format",
+      "category": "Fundamentals",
+      "first_seen": "2027-01-01T06:18:26.516186+00:00",
+      "pub_date": "2026-12-31T00:00:00+00:00"
+    },
+    "https://www.sigmacomputing.com/blog/ai-driven-decision-making": {
+      "url": "https://www.sigmacomputing.com/blog/ai-driven-decision-making",
+      "title": "AI-driven decision-making: How to turn reports into actions",
+      "description": "AI-driven decision-making turns reports into recorded decisions: AI explains changes, owners approve actions, and outcomes write back to data.",
+      "image": "https://cdn.sanity.io/images/9i48iita/production/f8ca9d0d01a4bd71e546f29f6109946e348e750e-2400x1260.webp?rect=0,3,2400,1254&w=1200&h=627&fit=crop&auto=format",
+      "category": "Fundamentals",
+      "first_seen": "2027-01-01T06:18:27.820444+00:00",
+      "pub_date": "2026-12-31T00:00:00+00:00"
+    },
+    "https://www.sigmacomputing.com/blog/white-label-reports": {
+      "url": "https://www.sigmacomputing.com/blog/white-label-reports",
+      "title": "White-label reports: Branded reports for every customer",
+      "description": "Learn how to scope each customer's data, brand every report, and automate delivery from one template on live warehouse data.",
+      "image": "https://cdn.sanity.io/images/9i48iita/production/c025bfa28326418e879b740e925013da843ada7c-2400x1260.webp?rect=0,3,2400,1254&w=1200&h=627&fit=crop&auto=format",
+      "category": "Fundamentals",
+      "first_seen": "2027-01-01T06:18:29.142446+00:00",
+      "pub_date": "2026-12-31T00:00:00+00:00"
+    },
+    "https://www.sigmacomputing.com/blog/chatgpt-data-analysis": {
+      "url": "https://www.sigmacomputing.com/blog/chatgpt-data-analysis",
+      "title": "ChatGPT data analysis: How to keep enterprise data safe",
+      "description": "ChatGPT data analysis can be safe for enterprise data. See which plans and data qualify, and how to keep permissions and audit logs on every query.",
+      "image": "https://cdn.sanity.io/images/9i48iita/production/2117b68dd3bf3af5f0a3de195c82e8635d92586e-2400x1260.webp?rect=0,3,2400,1254&w=1200&h=627&fit=crop&auto=format",
+      "category": "Fundamentals",
+      "first_seen": "2027-01-01T06:18:30.477393+00:00",
+      "pub_date": "2026-12-31T00:00:00+00:00"
+    },
     "https://www.sigmacomputing.com/resources/webinars-and-events/level-up-live-or-intro-to-pixel-perfect-reporting": {
       "url": "https://www.sigmacomputing.com/resources/webinars-and-events/level-up-live-or-intro-to-pixel-perfect-reporting",
       "title": "Level-Up, LIVE! | Intro to Pixel Perfect Reporting",
@@ -1572,51 +1622,6 @@
       "category": "Fundamentals",
       "first_seen": "2026-11-20T02:11:50.765862+00:00",
       "pub_date": "2026-11-18T00:00:00+00:00"
-    },
-    "https://www.sigmacomputing.com/blog/future-of-building-apps-at-scale": {
-      "url": "https://www.sigmacomputing.com/blog/future-of-building-apps-at-scale",
-      "title": "Introducing full stack apps in Sigma: IT-managed apps that anyone can build",
-      "description": "See how Sigma enables teams to build, deploy, and manage custom AI-powered React apps with enterprise security, governance, and infrastructure to scale.",
-      "image": "https://cdn.sanity.io/images/9i48iita/production/6b5db1610d0276d65a94e96c73eeb5f8601d126a-2400x1260.png?rect=0,3,2400,1254&w=1200&h=627&fit=crop&auto=format",
-      "category": "Apps",
-      "first_seen": "2026-11-17T18:22:09.774935+00:00",
-      "pub_date": "2026-11-17T00:00:00+00:00"
-    },
-    "https://www.sigmacomputing.com/resources/webinars-and-events/the-future-of-building": {
-      "url": "https://www.sigmacomputing.com/resources/webinars-and-events/the-future-of-building",
-      "title": "The future of building: Everyone builds. IT approved.",
-      "description": "Watch the Nov 17 livestream to see what anyone can build on Sigma and how IT approves every app, report, and agent in one place.",
-      "image": "https://cdn.sanity.io/images/9i48iita/production/64112554ea0db3851d8284db6dc547f2e3bbe988-3840x2160.png?rect=0,77,3840,2006&w=1200&h=627&fit=crop&auto=format",
-      "category": "Webinars & Events",
-      "first_seen": "2026-11-18T02:49:13.536136+00:00",
-      "pub_date": "2026-11-17T00:00:00+00:00"
-    },
-    "https://www.sigmacomputing.com/blog/build-sigma-apps-with-chatgpt": {
-      "url": "https://www.sigmacomputing.com/blog/build-sigma-apps-with-chatgpt",
-      "title": "Build Sigma apps with a single request using ChatGPT",
-      "description": "Learn how to connect ChatGPT to Sigma, ask questions of governed data, and turn the answer into a working scenario modeling app with a Sigma agent.",
-      "image": "https://cdn.sanity.io/images/9i48iita/production/cc68a0a375772bb76816cebbb5301c0be7e7dddd-2000x883.png?rect=155,0,1690,883&w=1200&h=627&fit=crop&auto=format",
-      "category": "Apps",
-      "first_seen": "2026-11-19T11:23:58.083612+00:00",
-      "pub_date": "2026-11-17T00:00:00+00:00"
-    },
-    "https://www.sigmacomputing.com/blog/sigma-context-engine": {
-      "url": "https://www.sigmacomputing.com/blog/sigma-context-engine",
-      "title": "Introducing the Sigma Context Engine: Teaching AI how your business works",
-      "description": "Trusted AI starts with the right context. See how the Sigma Context Engine uses context from your team’s work in Sigma to make AI responses more accurate and reliable.",
-      "image": "https://cdn.sanity.io/images/9i48iita/production/c426ebbb0160cb2c464b8bf1e8d5961ed3b1d87b-2400x1260.png?rect=0,3,2400,1254&w=1200&h=627&fit=crop&auto=format",
-      "category": "Product Updates",
-      "first_seen": "2026-11-16T21:52:40.901242+00:00",
-      "pub_date": "2026-11-16T00:00:00+00:00"
-    },
-    "https://www.sigmacomputing.com/blog/ai-budgets-limit-spend": {
-      "url": "https://www.sigmacomputing.com/blog/ai-budgets-limit-spend",
-      "title": "Introducing AI Budgets: Set limits on AI spend in Sigma",
-      "description": "Learn how Sigma admins can set a monthly AI spend cap for every user, with overrides by team, individual or account type, so AI costs stay inside your plan.",
-      "image": "https://cdn.sanity.io/images/9i48iita/production/95de04d4f3279ee98852677accc527397e9b940b-2400x1260.avif?rect=0,3,2400,1254&w=1200&h=627&fit=crop&auto=format",
-      "category": "Product Updates",
-      "first_seen": "2026-11-12T02:10:34.159652+00:00",
-      "pub_date": "2026-11-11T00:00:00+00:00"
     }
   }
 }

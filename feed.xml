@@ -5,8 +5,53 @@
     <link>https://www.sigmacomputing.com/blog</link>
     <description>sitemap.xmlから生成した非公式RSSフィードです。</description>
     <language>en</language>
-    <lastBuildDate>Thu, 31 Dec 2026 21:16:52 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 06:18:30 +0000</lastBuildDate>
     <atom:link href="https://shinyaa31.github.io/sigma-computing-rss/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>AI sales forecast: How agents flag at-risk deals</title>
+      <link>https://www.sigmacomputing.com/blog/ai-sales-forecast</link>
+      <guid isPermaLink="true">https://www.sigmacomputing.com/blog/ai-sales-forecast</guid>
+      <pubDate>Thu, 31 Dec 2026 00:00:00 +0000</pubDate>
+      <description>An AI sales forecast scores every open deal. See how an agent flags at-risk deals before the call and drafts notes a manager confirms.</description>
+      <category>Fundamentals</category>
+      <enclosure url="https://cdn.sanity.io/images/9i48iita/production/95f9fa0ec12420038e6f167d2f67b0d023542ea1-2400x1260.webp?rect=0,3,2400,1254&amp;w=1200&amp;h=627&amp;fit=crop&amp;auto=format" type="image/png" length="0"/>
+    </item>
+    <item>
+      <title>AI pricing: How AI agents flag discount leakage</title>
+      <link>https://www.sigmacomputing.com/blog/ai-pricing</link>
+      <guid isPermaLink="true">https://www.sigmacomputing.com/blog/ai-pricing</guid>
+      <pubDate>Thu, 31 Dec 2026 00:00:00 +0000</pubDate>
+      <description>See how AI pricing agents watch realized price and margin, flag discount leakage, and draft changes a person approves before any price moves.</description>
+      <category>Fundamentals</category>
+      <enclosure url="https://cdn.sanity.io/images/9i48iita/production/54c3baf8e346fd18bfc92267cab3395f3f6e1a19-2400x1260.webp?rect=0,3,2400,1254&amp;w=1200&amp;h=627&amp;fit=crop&amp;auto=format" type="image/png" length="0"/>
+    </item>
+    <item>
+      <title>AI-driven decision-making: How to turn reports into actions</title>
+      <link>https://www.sigmacomputing.com/blog/ai-driven-decision-making</link>
+      <guid isPermaLink="true">https://www.sigmacomputing.com/blog/ai-driven-decision-making</guid>
+      <pubDate>Thu, 31 Dec 2026 00:00:00 +0000</pubDate>
+      <description>AI-driven decision-making turns reports into recorded decisions: AI explains changes, owners approve actions, and outcomes write back to data.</description>
+      <category>Fundamentals</category>
+      <enclosure url="https://cdn.sanity.io/images/9i48iita/production/f8ca9d0d01a4bd71e546f29f6109946e348e750e-2400x1260.webp?rect=0,3,2400,1254&amp;w=1200&amp;h=627&amp;fit=crop&amp;auto=format" type="image/png" length="0"/>
+    </item>
+    <item>
+      <title>White-label reports: Branded reports for every customer</title>
+      <link>https://www.sigmacomputing.com/blog/white-label-reports</link>
+      <guid isPermaLink="true">https://www.sigmacomputing.com/blog/white-label-reports</guid>
+      <pubDate>Thu, 31 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Learn how to scope each customer's data, brand every report, and automate delivery from one template on live warehouse data.</description>
+      <category>Fundamentals</category>
+      <enclosure url="https://cdn.sanity.io/images/9i48iita/production/c025bfa28326418e879b740e925013da843ada7c-2400x1260.webp?rect=0,3,2400,1254&amp;w=1200&amp;h=627&amp;fit=crop&amp;auto=format" type="image/png" length="0"/>
+    </item>
+    <item>
+      <title>ChatGPT data analysis: How to keep enterprise data safe</title>
+      <link>https://www.sigmacomputing.com/blog/chatgpt-data-analysis</link>
+      <guid isPermaLink="true">https://www.sigmacomputing.com/blog/chatgpt-data-analysis</guid>
+      <pubDate>Thu, 31 Dec 2026 00:00:00 +0000</pubDate>
+      <description>ChatGPT data analysis can be safe for enterprise data. See which plans and data qualify, and how to keep permissions and audit logs on every query.</description>
+      <category>Fundamentals</category>
+      <enclosure url="https://cdn.sanity.io/images/9i48iita/production/2117b68dd3bf3af5f0a3de195c82e8635d92586e-2400x1260.webp?rect=0,3,2400,1254&amp;w=1200&amp;h=627&amp;fit=crop&amp;auto=format" type="image/png" length="0"/>
+    </item>
     <item>
       <title>Level-Up, LIVE! | Intro to Pixel Perfect Reporting</title>
       <link>https://www.sigmacomputing.com/resources/webinars-and-events/level-up-live-or-intro-to-pixel-perfect-reporting</link>
@@ -411,51 +456,6 @@
       <description>AI agent write access lets agents finish the update a finding calls for. Use 4 controls, from scoped actions to audit records, to do it safely.</description>
       <category>Fundamentals</category>
       <enclosure url="https://cdn.sanity.io/images/9i48iita/production/42551201a856c70beb4af7dcc5d968dc90006d46-2400x1300.png?rect=0,23,2400,1254&amp;w=1200&amp;h=627&amp;fit=crop&amp;auto=format" type="image/png" length="0"/>
-    </item>
-    <item>
-      <title>Introducing full stack apps in Sigma: IT-managed apps that anyone can build</title>
-      <link>https://www.sigmacomputing.com/blog/future-of-building-apps-at-scale</link>
-      <guid isPermaLink="true">https://www.sigmacomputing.com/blog/future-of-building-apps-at-scale</guid>
-      <pubDate>Tue, 17 Nov 2026 00:00:00 +0000</pubDate>
-      <description>See how Sigma enables teams to build, deploy, and manage custom AI-powered React apps with enterprise security, governance, and infrastructure to scale.</description>
-      <category>Apps</category>
-      <enclosure url="https://cdn.sanity.io/images/9i48iita/production/6b5db1610d0276d65a94e96c73eeb5f8601d126a-2400x1260.png?rect=0,3,2400,1254&amp;w=1200&amp;h=627&amp;fit=crop&amp;auto=format" type="image/png" length="0"/>
-    </item>
-    <item>
-      <title>The future of building: Everyone builds. IT approved.</title>
-      <link>https://www.sigmacomputing.com/resources/webinars-and-events/the-future-of-building</link>
-      <guid isPermaLink="true">https://www.sigmacomputing.com/resources/webinars-and-events/the-future-of-building</guid>
-      <pubDate>Tue, 17 Nov 2026 00:00:00 +0000</pubDate>
-      <description>Watch the Nov 17 livestream to see what anyone can build on Sigma and how IT approves every app, report, and agent in one place.</description>
-      <category>Webinars &amp; Events</category>
-      <enclosure url="https://cdn.sanity.io/images/9i48iita/production/64112554ea0db3851d8284db6dc547f2e3bbe988-3840x2160.png?rect=0,77,3840,2006&amp;w=1200&amp;h=627&amp;fit=crop&amp;auto=format" type="image/png" length="0"/>
-    </item>
-    <item>
-      <title>Build Sigma apps with a single request using ChatGPT</title>
-      <link>https://www.sigmacomputing.com/blog/build-sigma-apps-with-chatgpt</link>
-      <guid isPermaLink="true">https://www.sigmacomputing.com/blog/build-sigma-apps-with-chatgpt</guid>
-      <pubDate>Tue, 17 Nov 2026 00:00:00 +0000</pubDate>
-      <description>Learn how to connect ChatGPT to Sigma, ask questions of governed data, and turn the answer into a working scenario modeling app with a Sigma agent.</description>
-      <category>Apps</category>
-      <enclosure url="https://cdn.sanity.io/images/9i48iita/production/cc68a0a375772bb76816cebbb5301c0be7e7dddd-2000x883.png?rect=155,0,1690,883&amp;w=1200&amp;h=627&amp;fit=crop&amp;auto=format" type="image/png" length="0"/>
-    </item>
-    <item>
-      <title>Introducing the Sigma Context Engine: Teaching AI how your business works</title>
-      <link>https://www.sigmacomputing.com/blog/sigma-context-engine</link>
-      <guid isPermaLink="true">https://www.sigmacomputing.com/blog/sigma-context-engine</guid>
-      <pubDate>Mon, 16 Nov 2026 00:00:00 +0000</pubDate>
-      <description>Trusted AI starts with the right context. See how the Sigma Context Engine uses context from your team’s work in Sigma to make AI responses more accurate and reliable.</description>
-      <category>Product Updates</category>
-      <enclosure url="https://cdn.sanity.io/images/9i48iita/production/c426ebbb0160cb2c464b8bf1e8d5961ed3b1d87b-2400x1260.png?rect=0,3,2400,1254&amp;w=1200&amp;h=627&amp;fit=crop&amp;auto=format" type="image/png" length="0"/>
-    </item>
-    <item>
-      <title>Introducing AI Budgets: Set limits on AI spend in Sigma</title>
-      <link>https://www.sigmacomputing.com/blog/ai-budgets-limit-spend</link>
-      <guid isPermaLink="true">https://www.sigmacomputing.com/blog/ai-budgets-limit-spend</guid>
-      <pubDate>Wed, 11 Nov 2026 00:00:00 +0000</pubDate>
-      <description>Learn how Sigma admins can set a monthly AI spend cap for every user, with overrides by team, individual or account type, so AI costs stay inside your plan.</description>
-      <category>Product Updates</category>
-      <enclosure url="https://cdn.sanity.io/images/9i48iita/production/95de04d4f3279ee98852677accc527397e9b940b-2400x1260.avif?rect=0,3,2400,1254&amp;w=1200&amp;h=627&amp;fit=crop&amp;auto=format" type="image/png" length="0"/>
     </item>
   </channel>
 </rss>
